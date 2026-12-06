@@ -1,0 +1,2492 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Discover Khasab | اكتشف خصب — Musandam, Oman</title>
+
+  <!-- Google Fonts: English ('Plus Jakarta Sans' & 'Playfair Display') & Arabic ('Cairo' & 'Tajawal') -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Tajawal:wght@400;500;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Tailwind Configuration with Luxury Omani Coastal Palette -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: {
+              DEFAULT: '#0B2538',
+              light: '#133752',
+              dark: '#061724',
+            },
+            teal: {
+              fjord: '#0E7C7B',
+              light: '#149E9C',
+              soft: '#E6F4F4',
+            },
+            sand: {
+              DEFAULT: '#FAF7F2',
+              warm: '#F2ECE1',
+              border: '#E5DEC9',
+            },
+            gold: {
+              fort: '#C88A4B',
+              light: '#DFA366',
+              soft: '#FBF3EB',
+            },
+          },
+          fontFamily: {
+            enSans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            enSerif: ['"Playfair Display"', 'serif'],
+            arSans: ['"Cairo"', '"Tajawal"', 'sans-serif'],
+          },
+          boxShadow: {
+            soft: '0 10px 30px -5px rgba(11, 37, 56, 0.06)',
+            card: '0 12px 32px -8px rgba(11, 37, 56, 0.09)',
+            elevated: '0 24px 48px -12px rgba(11, 37, 56, 0.18)',
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    /* Dynamic Typography Switching Based on Direction */
+    html[dir="ltr"] body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+    html[dir="ltr"] .font-heading {
+      font-family: 'Playfair Display', serif;
+    }
+    html[dir="rtl"] body {
+      font-family: 'Cairo', 'Tajawal', sans-serif;
+    }
+    html[dir="rtl"] .font-heading {
+      font-family: 'Cairo', sans-serif;
+      font-weight: 800;
+    }
+
+    /* Subtle Scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #FAF7F2;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #C88A4B;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #0E7C7B;
+    }
+
+    /* Custom Animations */
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-6px); }
+    }
+    .animate-float-slow {
+      animation: floatSlow 6s ease-in-out infinite;
+    }
+
+    .glass-nav {
+      background: rgba(250, 247, 242, 0.88);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+    }
+
+    /* Hide scrollbar for horizontal filter pills on mobile */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+</head>
+<body class="bg-sand text-navy antialiased selection:bg-teal-fjord selection:text-white">
+
+  <!-- ==================== 1. STICKY GLASSMORPHISM NAVBAR ==================== -->
+  <header class="sticky top-0 z-40 glass-nav border-b border-sand-border/80 transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        
+        <!-- Brand Logo with Custom SVG Dhow & Fjord Emblem -->
+        <a href="#overview" class="flex items-center gap-3 group focus:outline-none">
+          <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-navy via-navy-light to-teal-fjord flex items-center justify-center shadow-md group-hover:scale-105 transition-transform">
+            <!-- Custom SVG Traditional Omani Dhow & Fjord Cliffs -->
+            <svg class="w-7 h-7 text-white" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M4 26L11 11L18 22L27 8L36 26H4Z" fill="#0E7C7B" fill-opacity="0.65"/>
+              <path d="M19 9C24 12 27 18 27 24H19V9Z" fill="#C88A4B"/>
+              <path d="M18 12C14 15 12 19 12 24H18V12Z" fill="#FAF7F2"/>
+              <path d="M8 26H32L29 30.5C28.4 31.4 27.4 32 26.3 32H13.7C12.6 32 11.6 31.4 11 30.5L8 26Z" fill="#FAF7F2"/>
+              <path d="M4 34.5C9 33 14 36 20 34.5C26 33 31 36 36 34.5" stroke="#149E9C" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="flex flex-col">
+            <span id="brand-title" class="text-lg sm:text-xl font-bold tracking-tight text-navy leading-tight">
+              Discover Khasab
+            </span>
+            <span id="brand-subtitle" class="text-xs font-medium text-teal-fjord tracking-wide">
+              Musandam • Sultanate of Oman
+            </span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden lg:flex items-center gap-7 text-sm font-semibold text-navy/80">
+          <a href="#overview" data-i18n="navOverview" class="hover:text-teal-fjord transition-colors py-2">Overview</a>
+          <a href="#directory" onclick="quickFilter('attraction')" data-i18n="navAttractions" class="hover:text-teal-fjord transition-colors py-2">Attractions</a>
+          <a href="#directory" onclick="quickFilter('tour')" data-i18n="navTours" class="hover:text-teal-fjord transition-colors py-2">Tour Companies</a>
+          <a href="#directory" onclick="quickFilter('hotel')" data-i18n="navHotels" class="hover:text-teal-fjord transition-colors py-2">Hotels</a>
+          <a href="#directory" onclick="quickFilter('restaurant')" data-i18n="navRestaurants" class="hover:text-teal-fjord transition-colors py-2">Restaurants</a>
+          <a href="#guide-planner" data-i18n="navGuide" class="hover:text-teal-fjord transition-colors py-2">Guide & Planner</a>
+        </nav>
+
+        <!-- Action Controls: Language Toggle, Saved Shortlist Drawer, Mobile Menu -->
+        <div class="flex items-center gap-2.5 sm:gap-3">
+          
+          <!-- Saved Shortlist / Trip Plan Drawer Button -->
+          <button
+            onclick="toggleDrawer(true)"
+            aria-label="Open Trip Shortlist"
+            class="relative flex items-center gap-2 px-3.5 py-2.5 rounded-xl bg-white border border-sand-border hover:border-teal-fjord text-navy font-semibold text-xs sm:text-sm shadow-sm transition-all"
+          >
+            <svg class="w-4 h-4 text-gold-fort" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+            </svg>
+            <span data-i18n="navSaved" class="hidden sm:inline">My Trip</span>
+            <span
+              id="saved-badge"
+              class="inline-flex items-center justify-center min-w-[20px] h-5 px-1.5 text-xs font-bold rounded-full bg-teal-fjord text-white"
+            >
+              0
+            </span>
+          </button>
+
+          <!-- Prominent AR / EN Language Toggle Button -->
+          <button
+            id="lang-toggle-btn"
+            onclick="toggleLanguage()"
+            class="flex items-center gap-2 px-4 py-2.5 rounded-xl bg-navy hover:bg-teal-fjord text-white font-bold text-xs sm:text-sm shadow-sm transition-all cursor-pointer"
+          >
+            <svg class="w-4 h-4 text-gold-light" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3 5h12M9 3v2m1.048 9.5A18.022 18.022 0 016.412 9m6.088 9h7M11 21l5-10 5 10M12.751 5C11.783 10.77 8.07 15.61 3 18.129" />
+            </svg>
+            <span id="lang-btn-label">العربية</span>
+          </button>
+
+          <!-- Mobile Menu Hamburger -->
+          <button
+            onclick="toggleMobileMenu()"
+            aria-label="Toggle Menu"
+            class="lg:hidden p-2.5 rounded-xl bg-white border border-sand-border text-navy hover:bg-sand-warm transition-colors"
+          >
+            <svg id="mobile-menu-icon" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Responsive Drawer Menu -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-white border-b border-sand-border px-4 pt-3 pb-5 space-y-2 shadow-lg">
+      <a href="#overview" onclick="toggleMobileMenu()" data-i18n="navOverview" class="block px-4 py-2.5 rounded-xl font-semibold text-navy hover:bg-sand">Overview</a>
+      <a href="#directory" onclick="quickFilter('attraction'); toggleMobileMenu()" data-i18n="navAttractions" class="block px-4 py-2.5 rounded-xl font-semibold text-navy hover:bg-sand">Attractions</a>
+      <a href="#directory" onclick="quickFilter('tour'); toggleMobileMenu()" data-i18n="navTours" class="block px-4 py-2.5 rounded-xl font-semibold text-navy hover:bg-sand">Tour Companies</a>
+      <a href="#directory" onclick="quickFilter('hotel'); toggleMobileMenu()" data-i18n="navHotels" class="block px-4 py-2.5 rounded-xl font-semibold text-navy hover:bg-sand">Hotels</a>
+      <a href="#directory" onclick="quickFilter('restaurant'); toggleMobileMenu()" data-i18n="navRestaurants" class="block px-4 py-2.5 rounded-xl font-semibold text-navy hover:bg-sand">Restaurants</a>
+      <a href="#guide-planner" onclick="toggleMobileMenu()" data-i18n="navGuide" class="block px-4 py-2.5 rounded-xl font-semibold text-navy hover:bg-sand">Guide & Planner</a>
+    </div>
+  </header>
+
+  <!-- ==================== 2. HERO SECTION ==================== -->
+  <section id="overview" class="relative overflow-hidden bg-navy text-white pt-12 pb-24 sm:pt-16 sm:pb-32">
+    <!-- Decorative Radial Glows -->
+    <div class="absolute -top-24 -left-24 w-96 h-96 rounded-full bg-teal-fjord/25 blur-3xl pointer-events-none"></div>
+    <div class="absolute top-12 right-0 w-80 h-80 rounded-full bg-gold-fort/20 blur-3xl pointer-events-none"></div>
+
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mx-auto text-center">
+        
+        <!-- Location Badge -->
+        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 border border-white/15 backdrop-blur-md text-gold-light text-xs sm:text-sm font-semibold mb-6">
+          <span class="w-2 h-2 rounded-full bg-teal-light animate-pulse"></span>
+          <span data-i18n="heroBadge">Musandam Governorate, Sultanate of Oman</span>
+        </div>
+
+        <!-- Main Headline -->
+        <h1 data-i18n="heroTitle" class="font-heading text-3xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-white leading-tight mb-5">
+          Where Dramatic Fjords Meet the Arabian Sea
+        </h1>
+
+        <!-- Subtitle -->
+        <p data-i18n="heroSubtitle" class="text-base sm:text-lg text-sand/85 leading-relaxed max-w-2xl mx-auto mb-9">
+          Your complete, verified guide to Khasab’s iconic landmarks, traditional dhow tour operators, cliffside resorts, and authentic coastal dining—all in one seamless portal.
+        </p>
+
+        <!-- Hero Unified Quick Search Bar -->
+        <div class="max-w-2xl mx-auto bg-white p-2 rounded-2xl shadow-elevated flex flex-col sm:flex-row items-stretch sm:items-center gap-2">
+          <div class="flex items-center flex-1 px-3.5 py-2">
+            <svg class="w-5 h-5 text-teal-fjord shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M17 11A6 6 0 115 11a6 6 0 0112 0z" />
+            </svg>
+            <input
+              id="hero-search-input"
+              type="text"
+              oninput="syncSearchFromHero(this.value)"
+              placeholder="Search dhow cruises, Telegraph Island, Atana, seafood..."
+              data-i18n-placeholder="heroSearchPlaceholder"
+              class="w-full px-3 py-1.5 text-sm sm:text-base text-navy placeholder-navy/45 bg-transparent focus:outline-none"
+            />
+          </div>
+          <a
+            href="#directory"
+            data-i18n="heroExploreBtn"
+            class="px-6 py-3.5 rounded-xl bg-teal-fjord hover:bg-teal-light text-white font-bold text-sm sm:text-base text-center transition-colors shadow-sm"
+          >
+            Explore Directory
+          </a>
+        </div>
+
+        <!-- Quick Stats Row -->
+        <div class="grid grid-cols-3 gap-3 sm:gap-6 max-w-2xl mx-auto mt-10 pt-8 border-t border-white/15">
+          <div class="text-center">
+            <div class="text-xl sm:text-3xl font-bold text-gold-light">24+</div>
+            <div data-i18n="statVerified" class="text-xs sm:text-sm text-sand/75 mt-1">Verified Listings</div>
+          </div>
+          <div class="text-center border-x border-white/15 px-2">
+            <div class="text-xl sm:text-3xl font-bold text-teal-light">6</div>
+            <div data-i18n="statLandmarks" class="text-xs sm:text-sm text-sand/75 mt-1">Iconic Landmarks</div>
+          </div>
+          <div class="text-center">
+            <div class="text-xl sm:text-3xl font-bold text-white">100%</div>
+            <div data-i18n="statBilingual" class="text-xs sm:text-sm text-sand/75 mt-1">Bilingual AR / EN</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Custom Layered SVG Fjord Cliffs & Arabian Sea Silhouette -->
+    <div class="absolute bottom-0 left-0 right-0 w-full overflow-hidden leading-none pointer-events-none">
+      <svg class="relative block w-full h-16 sm:h-24" viewBox="0 0 1440 120" preserveAspectRatio="none">
+        <!-- Distant Fjord Peaks -->
+        <path d="M0,120 L0,65 L140,30 L290,72 L460,22 L640,68 L820,18 L1010,64 L1210,28 L1440,60 L1440,120 Z" fill="#133752" fill-opacity="0.75"></path>
+        <!-- Mid Fjord Cliffs -->
+        <path d="M0,120 L0,82 L190,48 L380,88 L580,42 L790,85 L1030,45 L1260,82 L1440,54 L1440,120 Z" fill="#0E7C7B" fill-opacity="0.45"></path>
+        <!-- Smooth Sand Wave Transition -->
+        <path d="M0,96 C320,124 540,74 880,98 C1140,115 1310,88 1440,94 L1440,120 L0,120 Z" fill="#FAF7F2"></path>
+      </svg>
+    </div>
+  </section>
+
+  <!-- ==================== 3. INTEGRATED DIRECTORY SECTION ==================== -->
+  <main id="directory" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20">
+    
+    <!-- Section Header -->
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+      <div>
+        <span data-i18n="dirEyebrow" class="text-xs font-bold uppercase tracking-widest text-teal-fjord">
+          Integrated Tourism Directory
+        </span>
+        <h2 data-i18n="dirTitle" class="font-heading text-2xl sm:text-4xl font-bold text-navy mt-1">
+          Explore Everything in Khasab
+        </h2>
+      </div>
+      <p data-i18n="dirSubtitle" class="text-sm sm:text-base text-navy/70 max-w-xl">
+        Filter across attractions, licensed dhow tour companies, waterfront hotels, and authentic restaurants—or save favorites to build your custom trip plan.
+      </p>
+    </div>
+
+    <!-- Category Tabs & Smart Filter Bar -->
+    <div class="bg-white rounded-3xl p-4 sm:p-6 shadow-soft border border-sand-border mb-10">
+      
+      <!-- Category Pills -->
+      <div class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-4 border-b border-sand-border">
+        <button
+          onclick="setCategory('all')"
+          id="tab-all"
+          class="cat-tab active px-4 py-2.5 rounded-xl text-sm font-bold whitespace-nowrap transition-all bg-navy text-white shadow-sm"
+        >
+          <span data-i18n="catAll">All Listings</span> <span class="opacity-75 text-xs ml-1">(24)</span>
+        </button>
+        <button
+          onclick="setCategory('attraction')"
+          id="tab-attraction"
+          class="cat-tab px-4 py-2.5 rounded-xl text-sm font-bold whitespace-nowrap transition-all bg-sand text-navy hover:bg-sand-warm"
+        >
+          <span data-i18n="catAttractions">Attractions</span> <span class="opacity-75 text-xs ml-1">(6)</span>
+        </button>
+        <button
+          onclick="setCategory('tour')"
+          id="tab-tour"
+          class="cat-tab px-4 py-2.5 rounded-xl text-sm font-bold whitespace-nowrap transition-all bg-sand text-navy hover:bg-sand-warm"
+        >
+          <span data-i18n="catTours">Tour Companies</span> <span class="opacity-75 text-xs ml-1">(6)</span>
+        </button>
+        <button
+          onclick="setCategory('hotel')"
+          id="tab-hotel"
+          class="cat-tab px-4 py-2.5 rounded-xl text-sm font-bold whitespace-nowrap transition-all bg-sand text-navy hover:bg-sand-warm"
+        >
+          <span data-i18n="catHotels">Hotels & Resorts</span> <span class="opacity-75 text-xs ml-1">(6)</span>
+        </button>
+        <button
+          onclick="setCategory('restaurant')"
+          id="tab-restaurant"
+          class="cat-tab px-4 py-2.5 rounded-xl text-sm font-bold whitespace-nowrap transition-all bg-sand text-navy hover:bg-sand-warm"
+        >
+          <span data-i18n="catRestaurants">Restaurants</span> <span class="opacity-75 text-xs ml-1">(6)</span>
+        </button>
+      </div>
+
+      <!-- Search + Sub-Filters Grid -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 pt-4">
+        
+        <!-- Keyword Search -->
+        <div class="relative">
+          <input
+            id="dir-search-input"
+            type="text"
+            oninput="handleSearch(this.value)"
+            placeholder="Search by name, activity, dish..."
+            data-i18n-placeholder="dirSearchPlaceholder"
+            class="w-full px-4 py-2.5 rounded-xl bg-sand border border-sand-border text-sm text-navy placeholder-navy/45 focus:outline-none focus:border-teal-fjord"
+          />
+        </div>
+
+        <!-- Specialty / Experience Filter -->
+        <div>
+          <select
+            id="filter-specialty"
+            onchange="applyFilters()"
+            class="w-full px-4 py-2.5 rounded-xl bg-sand border border-sand-border text-sm font-medium text-navy focus:outline-none focus:border-teal-fjord"
+          >
+            <option value="all" data-i18n="specAll">All Experiences & Specialties</option>
+            <option value="dhow" data-i18n="specDhow">Dhow Cruise & Snorkeling</option>
+            <option value="mountain" data-i18n="specMountain">Mountain Safari & Adventure</option>
+            <option value="heritage" data-i18n="specHeritage">Heritage, Forts & Culture</option>
+            <option value="beach" data-i18n="specBeach">Beachfront & Sea View</option>
+            <option value="seafood" data-i18n="specSeafood">Fresh Seafood & Omani Dining</option>
+            <option value="family" data-i18n="specFamily">Family-Friendly</option>
+          </select>
+        </div>
+
+        <!-- Price Tier Filter -->
+        <div>
+          <select
+            id="filter-price"
+            onchange="applyFilters()"
+            class="w-full px-4 py-2.5 rounded-xl bg-sand border border-sand-border text-sm font-medium text-navy focus:outline-none focus:border-teal-fjord"
+          >
+            <option value="all" data-i18n="priceAll">All Price Tiers</option>
+            <option value="free" data-i18n="priceFree">Free / Public Access</option>
+            <option value="budget" data-i18n="priceBudget">$ • Value / Budget (Under 15 OMR)</option>
+            <option value="moderate" data-i18n="priceModerate">$$ • Mid-Range (15 – 40 OMR)</option>
+            <option value="luxury" data-i18n="priceLuxury">$$$ • Premium & Luxury (40+ OMR)</option>
+          </select>
+        </div>
+
+        <!-- Sort By Filter -->
+        <div>
+          <select
+            id="filter-sort"
+            onchange="applyFilters()"
+            class="w-full px-4 py-2.5 rounded-xl bg-sand border border-sand-border text-sm font-medium text-navy focus:outline-none focus:border-teal-fjord"
+          >
+            <option value="featured" data-i18n="sortFeatured">Sort: Featured & Popular</option>
+            <option value="rating" data-i18n="sortRating">Sort: Highest Rated</option>
+            <option value="priceAsc" data-i18n="sortPriceAsc">Sort: Price (Low to High)</option>
+            <option value="priceDesc" data-i18n="sortPriceDesc">Sort: Price (High to Low)</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Active Results Count & Reset -->
+      <div class="flex items-center justify-between mt-4 pt-3 border-t border-sand-border/60 text-xs sm:text-sm text-navy/70">
+        <div id="results-counter">Showing 24 verified places in Khasab</div>
+        <button
+          onclick="resetFilters()"
+          data-i18n="resetFilters"
+          class="font-semibold text-teal-fjord hover:text-navy underline underline-offset-4 transition-colors"
+        >
+          Reset Filters
+        </button>
+      </div>
+    </div>
+
+    <!-- Directory Cards Grid -->
+    <div id="listings-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-7">
+      <!-- Dynamically populated via JS -->
+    </div>
+
+    <!-- Empty Search State -->
+    <div id="empty-state" class="hidden text-center py-16 px-4 bg-white rounded-3xl border border-sand-border shadow-soft">
+      <div class="w-16 h-16 mx-auto rounded-2xl bg-sand flex items-center justify-center text-gold-fort mb-4">
+        <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M17 11A6 6 0 115 11a6 6 0 0112 0z" />
+        </svg>
+      </div>
+      <h3 data-i18n="emptyTitle" class="text-xl font-bold text-navy mb-2">No matching places found</h3>
+      <p data-i18n="emptyDesc" class="text-sm text-navy/65 max-w-md mx-auto mb-6">
+        Try adjusting your search keywords or resetting the category and price filters to see all Khasab listings.
+      </p>
+      <button
+        onclick="resetFilters()"
+        data-i18n="resetFilters"
+        class="px-5 py-2.5 rounded-xl bg-teal-fjord text-white font-semibold text-sm hover:bg-navy transition-colors"
+      >
+        Reset Filters
+      </button>
+    </div>
+  </main>
+
+  <!-- ==================== 4. INTERACTIVE TRIP PLANNER & VISITOR GUIDE ==================== -->
+  <section id="guide-planner" class="bg-sand-warm/70 border-t border-sand-border py-16 sm:py-24">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span data-i18n="guideEyebrow" class="text-xs font-bold uppercase tracking-widest text-gold-fort">
+          Plan Your Journey
+        </span>
+        <h2 data-i18n="guideTitle" class="font-heading text-2xl sm:text-4xl font-bold text-navy mt-1">
+          Essential Khasab Travel Guide & Trip Builder
+        </h2>
+        <p data-i18n="guideSubtitle" class="text-sm sm:text-base text-navy/70 mt-3">
+          Everything you need to know before arriving in the Norway of Arabia—plus an instant budget estimator for your saved itinerary.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        
+        <!-- Left 7 Cols: Essential Visitor Guide Tabs -->
+        <div class="lg:col-span-7 bg-white rounded-3xl p-6 sm:p-8 shadow-soft border border-sand-border">
+          
+          <!-- Guide Tab Buttons -->
+          <div class="flex flex-wrap gap-2 pb-5 border-b border-sand-border mb-6">
+            <button
+              onclick="setGuideTab('access')"
+              id="gtab-access"
+              class="guide-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-navy text-white transition-all"
+            >
+              <span data-i18n="gTabAccess">How to Get There</span>
+            </button>
+            <button
+              onclick="setGuideTab('season')"
+              id="gtab-season"
+              class="guide-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-sand text-navy hover:bg-sand-warm transition-all"
+            >
+              <span data-i18n="gTabSeason">Best Time to Visit</span>
+            </button>
+            <button
+              onclick="setGuideTab('tips')"
+              id="gtab-tips"
+              class="guide-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-sand text-navy hover:bg-sand-warm transition-all"
+            >
+              <span data-i18n="gTabTips">Currency & Practical Tips</span>
+            </button>
+          </div>
+
+          <!-- Guide Tab Content Container -->
+          <div id="guide-content-area" class="space-y-4">
+            <!-- Populated dynamically in EN/AR -->
+          </div>
+        </div>
+
+        <!-- Right 5 Cols: Smart Trip Shortlist & Multi-Currency Budget Estimator -->
+        <div class="lg:col-span-5 bg-navy text-white rounded-3xl p-6 sm:p-8 shadow-card relative overflow-hidden">
+          <div class="absolute -bottom-16 -right-16 w-48 h-48 rounded-full bg-teal-fjord/30 blur-2xl pointer-events-none"></div>
+
+          <div class="flex items-center justify-between mb-4">
+            <div>
+              <span data-i18n="plannerBadge" class="text-xs font-bold uppercase tracking-wider text-gold-light">
+                Interactive Shortlist
+              </span>
+              <h3 data-i18n="plannerTitle" class="text-xl sm:text-2xl font-bold mt-0.5">
+                My Khasab Trip Plan
+              </h3>
+            </div>
+
+            <!-- Currency Selector (OMR / AED / USD) -->
+            <select
+              id="currency-selector"
+              onchange="changeCurrency(this.value)"
+              class="px-3 py-1.5 rounded-xl bg-white/10 border border-white/20 text-xs sm:text-sm font-bold text-white focus:outline-none"
+            >
+              <option value="OMR" class="text-navy">OMR (ر.ع)</option>
+              <option value="AED" class="text-navy">AED (د.إ)</option>
+              <option value="USD" class="text-navy">USD ($)</option>
+            </select>
+          </div>
+
+          <p data-i18n="plannerDesc" class="text-xs sm:text-sm text-sand/75 mb-5">
+            Click the heart icon on any attraction, tour, hotel, or restaurant to build your personalized itinerary and estimate costs.
+          </p>
+
+          <!-- Saved Items Preview List -->
+          <div id="planner-inline-list" class="space-y-2.5 max-h-64 overflow-y-auto pr-1 mb-6">
+            <!-- Populated via JS -->
+          </div>
+
+          <!-- Estimated Total Bar -->
+          <div class="p-4 rounded-2xl bg-white/10 border border-white/15 flex items-center justify-between mb-5">
+            <div>
+              <div data-i18n="estTotalLabel" class="text-xs text-sand/75">Estimated Activity & Stay Total</div>
+              <div class="text-[11px] text-gold-light mt-0.5" data-i18n="estNote">Based on average 1 person / 1 night</div>
+            </div>
+            <div id="planner-total-display" class="text-xl sm:text-2xl font-bold text-teal-light">
+              0.00 OMR
+            </div>
+          </div>
+
+          <div class="flex gap-2.5">
+            <button
+              onclick="toggleDrawer(true)"
+              data-i18n="managePlanBtn"
+              class="flex-1 py-3 px-4 rounded-xl bg-teal-fjord hover:bg-teal-light text-white font-bold text-sm transition-colors"
+            >
+              Open Full Itinerary
+            </button>
+            <button
+              onclick="loadSampleItinerary()"
+              data-i18n="samplePlanBtn"
+              class="py-3 px-4 rounded-xl bg-white/10 hover:bg-white/20 text-white font-semibold text-xs sm:text-sm transition-colors"
+            >
+              + Sample 2-Day Plan
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 5. FOOTER ==================== -->
+  <footer class="bg-navy-dark text-sand/80 border-t border-white/10 pt-14 pb-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-10 pb-10 border-b border-white/10">
+        
+        <!-- Brand Info -->
+        <div>
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-9 h-9 rounded-xl bg-teal-fjord flex items-center justify-center text-white font-bold">
+              K
+            </div>
+            <span id="footer-brand" class="text-lg font-bold text-white">Discover Khasab | اكتشف خصب</span>
+          </div>
+          <p data-i18n="footerAbout" class="text-sm text-sand/65 leading-relaxed">
+            An integrated bilingual tourism portal showcasing the natural fjords, heritage forts, licensed tour operators, hospitality, and culinary gems of Khasab, Musandam Governorate, Sultanate of Oman.
+          </p>
+        </div>
+
+        <!-- Quick Categories -->
+        <div>
+          <h4 data-i18n="footerQuickLinks" class="text-white font-bold text-sm uppercase tracking-wider mb-4">Directory Categories</h4>
+          <ul class="space-y-2.5 text-sm">
+            <li><a href="#directory" onclick="quickFilter('attraction')" data-i18n="catAttractions" class="hover:text-gold-light transition-colors">Attractions</a></li>
+            <li><a href="#directory" onclick="quickFilter('tour')" data-i18n="catTours" class="hover:text-gold-light transition-colors">Tour Companies</a></li>
+            <li><a href="#directory" onclick="quickFilter('hotel')" data-i18n="catHotels" class="hover:text-gold-light transition-colors">Hotels & Resorts</a></li>
+            <li><a href="#directory" onclick="quickFilter('restaurant')" data-i18n="catRestaurants" class="hover:text-gold-light transition-colors">Restaurants</a></li>
+          </ul>
+        </div>
+
+        <!-- Emergency & Tourist Assistance -->
+        <div>
+          <h4 data-i18n="footerContacts" class="text-white font-bold text-sm uppercase tracking-wider mb-4">Oman Tourist Assistance</h4>
+          <ul class="space-y-2.5 text-sm text-sand/70">
+            <li class="flex items-center justify-between">
+              <span data-i18n="emergencyPolice">Royal Oman Police / Emergency:</span>
+              <span class="font-bold text-white" dir="ltr">9999</span>
+            </li>
+            <li class="flex items-center justify-between">
+              <span data-i18n="tourismCallCenter">Oman Tourism Call Center:</span>
+              <span class="font-bold text-white" dir="ltr">+968 800 77799</span>
+            </li>
+            <li class="flex items-center justify-between">
+              <span data-i18n="khasabAirport">Khasab Airport (KHS):</span>
+              <span class="font-bold text-white" dir="ltr">+968 2673 0555</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-sand/50">
+        <p data-i18n="footerCopyright">© 2026 Discover Khasab — Musandam Tourism Portal, Sultanate of Oman.</p>
+        <p data-i18n="footerTagline">Crafted for travelers exploring the Norway of Arabia.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== 6. DETAILS & INSTANT BOOKING MODAL ==================== -->
+  <div id="detail-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-navy/70 backdrop-blur-sm">
+    <div class="bg-white rounded-3xl max-w-2xl w-full max-h-[90vh] overflow-y-auto shadow-elevated border border-sand-border relative">
+      
+      <!-- Modal Top Banner -->
+      <div id="modal-banner" class="relative h-44 sm:h-52 p-6 flex flex-col justify-between text-white bg-gradient-to-br from-navy via-navy-light to-teal-fjord">
+        <div class="flex items-center justify-between">
+          <span id="modal-cat-badge" class="px-3.5 py-1 rounded-full bg-white/15 backdrop-blur-md text-xs font-bold">
+            Category
+          </span>
+          <button
+            onclick="closeModal()"
+            aria-label="Close modal"
+            class="w-9 h-9 rounded-full bg-black/25 hover:bg-black/45 flex items-center justify-center text-white transition-colors"
+          >
+            ✕
+          </button>
+        </div>
+
+        <div>
+          <div class="flex items-center gap-2 text-xs text-gold-light font-semibold mb-1">
+            <span id="modal-subcat">Subcategory</span>
+            <span>•</span>
+            <span id="modal-rating">★ 4.9</span>
+          </div>
+          <h3 id="modal-title" class="font-heading text-2xl sm:text-3xl font-bold leading-snug">
+            Listing Title
+          </h3>
+        </div>
+      </div>
+
+      <!-- Modal Body -->
+      <div class="p-6 sm:p-8 space-y-6">
+        
+        <!-- Quick Meta Pills -->
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+          <div class="p-3.5 rounded-2xl bg-sand border border-sand-border">
+            <div data-i18n="modalPriceLabel" class="text-[11px] font-bold uppercase text-navy/50">Estimated Price</div>
+            <div id="modal-price" class="text-sm font-bold text-teal-fjord mt-0.5">20 OMR / $52</div>
+          </div>
+          <div class="p-3.5 rounded-2xl bg-sand border border-sand-border">
+            <div data-i18n="modalHoursLabel" class="text-[11px] font-bold uppercase text-navy/50">Hours / Schedule</div>
+            <div id="modal-hours" class="text-sm font-bold text-navy mt-0.5">08:00 AM – 06:00 PM</div>
+          </div>
+          <div class="p-3.5 rounded-2xl bg-sand border border-sand-border">
+            <div data-i18n="modalLocationLabel" class="text-[11px] font-bold uppercase text-navy/50">Location</div>
+            <div id="modal-location" class="text-sm font-bold text-navy mt-0.5">Khasab Harbor</div>
+          </div>
+        </div>
+
+        <!-- Full Description -->
+        <div>
+          <h4 data-i18n="modalAboutHeading" class="text-sm font-bold uppercase tracking-wider text-navy/60 mb-2">Overview & Experience</h4>
+          <p id="modal-desc" class="text-sm sm:text-base text-navy/85 leading-relaxed">
+            Detailed description goes here.
+          </p>
+        </div>
+
+        <!-- Highlights / Tags -->
+        <div>
+          <h4 data-i18n="modalHighlightsHeading" class="text-sm font-bold uppercase tracking-wider text-navy/60 mb-2.5">Key Highlights</h4>
+          <div id="modal-tags" class="flex flex-wrap gap-2">
+            <!-- Populated dynamically -->
+          </div>
+        </div>
+
+        <!-- Direct Contact & Shortlist Actions -->
+        <div class="flex flex-wrap items-center gap-3 pt-2 border-t border-sand-border">
+          <a
+            id="modal-call-btn"
+            href="tel:+96899102068"
+            class="flex-1 min-w-[140px] py-3 px-4 rounded-xl bg-navy hover:bg-navy-light text-white font-bold text-xs sm:text-sm text-center flex items-center justify-center gap-2 transition-colors"
+          >
+            <span>📞</span>
+            <span id="modal-phone-text" dir="ltr">+968 9910 2068</span>
+          </a>
+
+          <a
+            id="modal-whatsapp-btn"
+            href="#"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="flex-1 min-w-[140px] py-3 px-4 rounded-xl bg-[#1F8E5A] hover:bg-[#19784B] text-white font-bold text-xs sm:text-sm text-center flex items-center justify-center gap-2 transition-colors"
+          >
+            <span>💬</span>
+            <span data-i18n="modalWhatsappBtn">WhatsApp Inquiry</span>
+          </a>
+
+          <button
+            id="modal-save-btn"
+            onclick="toggleSaveFromModal()"
+            class="py-3 px-4 rounded-xl border border-sand-border bg-sand hover:bg-sand-warm text-navy font-bold text-xs sm:text-sm transition-colors"
+          >
+            ♥ <span data-i18n="modalSaveBtn">Save to Trip</span>
+          </button>
+        </div>
+
+        <!-- Instant Booking / Reservation Inquiry Simulator -->
+        <div class="bg-sand rounded-2xl p-5 border border-sand-border">
+          <h4 data-i18n="bookingFormTitle" class="text-base font-bold text-navy mb-1">
+            Instant Booking / Reservation Request
+          </h4>
+          <p data-i18n="bookingFormSub" class="text-xs text-navy/65 mb-4">
+            Send a direct inquiry to reserve your tour, room, or table—no prepayment required.
+          </p>
+
+          <form id="booking-form" onsubmit="submitBooking(event)" class="space-y-3">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <input
+                type="text"
+                required
+                id="book-name"
+                data-i18n-placeholder="bookNamePlaceholder"
+                placeholder="Your Full Name"
+                class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-sand-border text-sm text-navy focus:outline-none focus:border-teal-fjord"
+              />
+              <input
+                type="tel"
+                required
+                id="book-phone"
+                data-i18n-placeholder="bookPhonePlaceholder"
+                placeholder="Phone / WhatsApp (+968 / +971)"
+                class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-sand-border text-sm text-navy focus:outline-none focus:border-teal-fjord"
+              />
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <input
+                type="date"
+                required
+                id="book-date"
+                class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-sand-border text-sm text-navy focus:outline-none focus:border-teal-fjord"
+              />
+              <select
+                id="book-guests"
+                class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-sand-border text-sm text-navy focus:outline-none focus:border-teal-fjord"
+              >
+                <option value="1" data-i18n="guests1">1 Guest</option>
+                <option value="2" selected data-i18n="guests2">2 Guests</option>
+                <option value="4" data-i18n="guests4">4 Guests (Family)</option>
+                <option value="6+" data-i18n="guests6">6+ Guests (Group)</option>
+              </select>
+            </div>
+            <button
+              type="submit"
+              data-i18n="bookSubmitBtn"
+              class="w-full py-3 rounded-xl bg-teal-fjord hover:bg-navy text-white font-bold text-sm transition-colors shadow-sm"
+            >
+              Confirm Inquiry Request
+            </button>
+          </form>
+
+          <!-- Confirmation Feedback Box -->
+          <div id="booking-confirmation" class="hidden mt-3 p-4 rounded-xl bg-teal-soft border border-teal-fjord/30 text-navy text-sm">
+            <div class="font-bold text-teal-fjord mb-1" data-i18n="bookSuccessTitle">✓ Request Sent Successfully!</div>
+            <p id="booking-confirmation-text" class="text-xs text-navy/80"></p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== 7. SLIDE-OVER TRIP SHORTLIST DRAWER ==================== -->
+  <div id="shortlist-drawer" class="fixed inset-0 z-50 hidden">
+    <!-- Backdrop -->
+    <div onclick="toggleDrawer(false)" class="absolute inset-0 bg-navy/60 backdrop-blur-xs"></div>
+
+    <!-- Drawer Panel (adapts to LTR/RTL side automatically via end-0) -->
+    <div class="absolute inset-y-0 end-0 w-full max-w-md bg-white shadow-elevated flex flex-col justify-between border-s border-sand-border">
+      
+      <!-- Drawer Header -->
+      <div class="p-6 border-b border-sand-border flex items-center justify-between bg-sand">
+        <div>
+          <span data-i18n="drawerEyebrow" class="text-xs font-bold uppercase tracking-wider text-teal-fjord">Your Personalized Itinerary</span>
+          <h3 data-i18n="drawerTitle" class="text-xl font-bold text-navy">Saved Khasab Shortlist</h3>
+        </div>
+        <button
+          onclick="toggleDrawer(false)"
+          class="w-9 h-9 rounded-full bg-white border border-sand-border hover:bg-sand-warm flex items-center justify-center text-navy font-bold"
+        >
+          ✕
+        </button>
+      </div>
+
+      <!-- Drawer Saved Items List -->
+      <div id="drawer-items-list" class="flex-1 overflow-y-auto p-6 space-y-3">
+        <!-- Populated via JS -->
+      </div>
+
+      <!-- Drawer Footer -->
+      <div class="p-6 border-t border-sand-border bg-sand space-y-4">
+        <div class="flex items-center justify-between">
+          <span data-i18n="estTotalLabel" class="text-sm font-semibold text-navy/75">Estimated Total</span>
+          <span id="drawer-total-display" class="text-xl font-bold text-teal-fjord">0.00 OMR</span>
+        </div>
+
+        <div class="flex gap-2.5">
+          <button
+            onclick="copyItineraryToClipboard()"
+            data-i18n="copyPlanBtn"
+            class="flex-1 py-3 px-4 rounded-xl bg-navy hover:bg-teal-fjord text-white font-bold text-sm transition-colors"
+          >
+            Copy Trip Plan
+          </button>
+          <button
+            onclick="clearSavedItems()"
+            data-i18n="clearPlanBtn"
+            class="py-3 px-4 rounded-xl bg-white border border-sand-border hover:bg-red-50 hover:text-red-600 text-navy font-semibold text-sm transition-colors"
+          >
+            Clear
+          </button>
+        </div>
+        <div id="copy-toast" class="hidden text-center text-xs font-bold text-teal-fjord">
+          ✓ Copied to clipboard!
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ==================== 8. JAVASCRIPT DATA & APPLICATION LOGIC ==================== -->
+  <script>
+    // -------------------- BILINGUAL UI DICTIONARY --------------------
+    const I18N = {
+      en: {
+        brandTitle: "Discover Khasab",
+        brandSubtitle: "Musandam • Sultanate of Oman",
+        navOverview: "Overview",
+        navAttractions: "Attractions",
+        navTours: "Tour Companies",
+        navHotels: "Hotels",
+        navRestaurants: "Restaurants",
+        navGuide: "Guide & Planner",
+        navSaved: "My Trip",
+        langBtnLabel: "العربية",
+
+        heroBadge: "Musandam Governorate, Sultanate of Oman",
+        heroTitle: "Where Dramatic Fjords Meet the Arabian Sea",
+        heroSubtitle: "Your complete, verified guide to Khasab’s iconic landmarks, traditional dhow tour operators, cliffside resorts, and authentic coastal dining—all in one seamless portal.",
+        heroSearchPlaceholder: "Search dhow cruises, Telegraph Island, Atana, seafood...",
+        heroExploreBtn: "Explore Directory",
+        statVerified: "Verified Listings",
+        statLandmarks: "Iconic Landmarks",
+        statBilingual: "Bilingual AR / EN",
+
+        dirEyebrow: "Integrated Tourism Directory",
+        dirTitle: "Explore Everything in Khasab",
+        dirSubtitle: "Filter across attractions, licensed dhow tour companies, waterfront hotels, and authentic restaurants—or save favorites to build your custom trip plan.",
+        catAll: "All Listings",
+        catAttractions: "Attractions",
+        catTours: "Tour Companies",
+        catHotels: "Hotels & Resorts",
+        catRestaurants: "Restaurants",
+
+        dirSearchPlaceholder: "Search by name, activity, dish...",
+        specAll: "All Experiences & Specialties",
+        specDhow: "Dhow Cruise & Snorkeling",
+        specMountain: "Mountain Safari & Adventure",
+        specHeritage: "Heritage, Forts & Culture",
+        specBeach: "Beachfront & Sea View",
+        specSeafood: "Fresh Seafood & Omani Dining",
+        specFamily: "Family-Friendly",
+
+        priceAll: "All Price Tiers",
+        priceFree: "Free / Public Access",
+        priceBudget: "$ • Value / Budget (Under 15 OMR)",
+        priceModerate: "$$ • Mid-Range (15 – 40 OMR)",
+        priceLuxury: "$$$ • Premium & Luxury (40+ OMR)",
+
+        sortFeatured: "Sort: Featured & Popular",
+        sortRating: "Sort: Highest Rated",
+        sortPriceAsc: "Sort: Price (Low to High)",
+        sortPriceDesc: "Sort: Price (High to Low)",
+
+        resetFilters: "Reset Filters",
+        showingCount: (n) => `Showing ${n} verified places in Khasab`,
+        emptyTitle: "No matching places found",
+        emptyDesc: "Try adjusting your search keywords or resetting the category and price filters to see all Khasab listings.",
+
+        viewDetailsBtn: "Details & Book",
+        savedLabel: "Saved",
+        saveLabel: "Save",
+        freeEntry: "Free Entry",
+
+        guideEyebrow: "Plan Your Journey",
+        guideTitle: "Essential Khasab Travel Guide & Trip Builder",
+        guideSubtitle: "Everything you need to know before arriving in the Norway of Arabia—plus an instant budget estimator for your saved itinerary.",
+        gTabAccess: "How to Get There",
+        gTabSeason: "Best Time to Visit",
+        gTabTips: "Currency & Practical Tips",
+
+        plannerBadge: "Interactive Shortlist",
+        plannerTitle: "My Khasab Trip Plan",
+        plannerDesc: "Click the heart icon on any attraction, tour, hotel, or restaurant to build your personalized itinerary and estimate costs.",
+        estTotalLabel: "Estimated Activity & Stay Total",
+        estNote: "Based on average 1 person / 1 night",
+        managePlanBtn: "Open Full Itinerary",
+        samplePlanBtn: "+ Sample 2-Day Plan",
+        emptyPlannerText: "Your trip shortlist is currently empty. Save places from the directory above or load a sample 2-day itinerary.",
+
+        modalPriceLabel: "Estimated Price",
+        modalHoursLabel: "Hours / Schedule",
+        modalLocationLabel: "Location",
+        modalAboutHeading: "Overview & Experience",
+        modalHighlightsHeading: "Key Highlights",
+        modalWhatsappBtn: "WhatsApp Inquiry",
+        modalSaveBtn: "Save to Trip",
+        modalSavedBtn: "Saved in Trip",
+        bookingFormTitle: "Instant Booking / Reservation Request",
+        bookingFormSub: "Send a direct inquiry to reserve your tour, room, or table—no prepayment required.",
+        bookNamePlaceholder: "Your Full Name",
+        bookPhonePlaceholder: "Phone / WhatsApp (+968 / +971)",
+        guests1: "1 Guest",
+        guests2: "2 Guests",
+        guests4: "4 Guests (Family)",
+        guests6: "6+ Guests (Group)",
+        bookSubmitBtn: "Confirm Inquiry Request",
+        bookSuccessTitle: "✓ Request Sent Successfully!",
+
+        drawerEyebrow: "Your Personalized Itinerary",
+        drawerTitle: "Saved Khasab Shortlist",
+        copyPlanBtn: "Copy Trip Plan",
+        clearPlanBtn: "Clear",
+        copiedToast: "✓ Trip plan copied to clipboard!",
+
+        footerAbout: "An integrated bilingual tourism portal showcasing the natural fjords, heritage forts, licensed tour operators, hospitality, and culinary gems of Khasab, Musandam Governorate, Sultanate of Oman.",
+        footerQuickLinks: "Directory Categories",
+        footerContacts: "Oman Tourist Assistance",
+        emergencyPolice: "Royal Oman Police / Emergency:",
+        tourismCallCenter: "Oman Tourism Call Center:",
+        khasabAirport: "Khasab Airport (KHS):",
+        footerCopyright: "© 2026 Discover Khasab — Musandam Tourism Portal, Sultanate of Oman.",
+        footerTagline: "Crafted for travelers exploring the Norway of Arabia."
+      },
+      ar: {
+        brandTitle: "اكتشف خصب",
+        brandSubtitle: "محافظة مسندم • سلطنة عُمان",
+        navOverview: "نظرة عامة",
+        navAttractions: "المعالم السياحية",
+        navTours: "شركات السياحة",
+        navHotels: "الفنادق والمنتجعات",
+        navRestaurants: "المطاعم",
+        navGuide: "الدليل ومخطط الرحلة",
+        navSaved: "رحلتي",
+        langBtnLabel: "English",
+
+        heroBadge: "محافظة مسندم، سلطنة عُمان",
+        heroTitle: "حيث تلتقي الأخاديد البحرية الشاهقة ببحر العرب",
+        heroSubtitle: "دليلك الشامل والموثوق لأبرز المعالم السياحية في خصب، وشركات الرحلات البحرية بالداو التقليدي، والمنتجعات المطلة على البحر، والمطاعم المحلية في مكان واحد.",
+        heroSearchPlaceholder: "ابحث عن رحلات الداو، جزيرة التلغراف، أتانا، مأكولات بحرية...",
+        heroExploreBtn: "استكشف الدليل",
+        statVerified: "جهة سياحية موثقة",
+        statLandmarks: "معالم بارزة",
+        statBilingual: "ثنائي اللغة عربي / إنجليزي",
+
+        dirEyebrow: "الدليل السياحي المتكامل",
+        dirTitle: "استكشف كل ما في خصب",
+        dirSubtitle: "تصفّح المعالم السياحية، وشركات الرحلات المرخصة، والفنادق والمنتجعات، والمطاعم—واحفظ وجهاتك المفضلة لبناء برنامج رحلتك.",
+        catAll: "جميع الوجهات",
+        catAttractions: "المعالم السياحية",
+        catTours: "شركات السياحة",
+        catHotels: "الفنادق والمنتجعات",
+        catRestaurants: "المطاعم والمقاهي",
+
+        dirSearchPlaceholder: "ابحث بالاسم، النشاط، أو نوع الطعام...",
+        specAll: "جميع التجارب والتخصصات",
+        specDhow: "رحلات الداو والسباحة",
+        specMountain: "سفاري الجبال والمغامرات",
+        specHeritage: "التراث والقلاع والثقافة",
+        specBeach: "إطلالة بحرية وشاطئية",
+        specSeafood: "مأكولات بحرية ومطبخ عماني",
+        specFamily: "مناسب للعائلات",
+
+        priceAll: "جميع الفئات السعرية",
+        priceFree: "مجاني / دخول عام",
+        priceBudget: "$ • اقتصادي (أقل من 15 ر.ع)",
+        priceModerate: "$$ • متوسط (15 – 40 ر.ع)",
+        priceLuxury: "$$$ • فاخر ومميز (أكثر من 40 ر.ع)",
+
+        sortFeatured: "الترتيب: الأكثر شهرة",
+        sortRating: "الترتيب: الأعلى تقييماً",
+        sortPriceAsc: "الترتيب: السعر (الأقل للأعلى)",
+        sortPriceDesc: "الترتيب: السعر (الأعلى للأقل)",
+
+        resetFilters: "إعادة ضبط الفلاتر",
+        showingCount: (n) => `عرض ${n} وجهة سياحية موثقة في خصب`,
+        emptyTitle: "لم يتم العثور على نتائج مطابقة",
+        emptyDesc: "جرّب تغيير كلمات البحث أو إعادة ضبط الفلاتر لعرض جميع الوجهات والخدمات في خصب.",
+
+        viewDetailsBtn: "التفاصيل والحجز",
+        savedLabel: "محفوظ",
+        saveLabel: "حفظ",
+        freeEntry: "دخول مجاني",
+
+        guideEyebrow: "خطط لرحلتك",
+        guideTitle: "دليل السفر الأساسي ومخطط رحلة خصب",
+        guideSubtitle: "كل ما تحتاج معرفته قبل زيارتك إلى نرويج العرب—مع حاسبة تقديرية لتكلفة برنامج رحلتك المحفوظ.",
+        gTabAccess: "كيفية الوصول",
+        gTabSeason: "أفضل وقت للزيارة",
+        gTabTips: "العملة ونصائح مهمة",
+
+        plannerBadge: "قائمة الرحلة التفاعلية",
+        plannerTitle: "برنامج رحلتي في خصب",
+        plannerDesc: "اضغط على أيقونة القلب في أي معلم أو شركة سياحة أو فندق أو مطعم لإضافته إلى برنامجك وحساب التكلفة التقديرية.",
+        estTotalLabel: "التكلفة التقديرية للأنشطة والإقامة",
+        estNote: "تقدير متوسط لشخص واحد / ليلة واحدة",
+        managePlanBtn: "عرض البرنامج الكامل",
+        samplePlanBtn: "+ خطة مقترحة ليومين",
+        emptyPlannerText: "قائمة رحلتك فارغة حالياً. احفظ وجهاتك المفضلة من الدليل أعلاه أو حمّل خطة مقترحة ليومين.",
+
+        modalPriceLabel: "التكلفة التقديرية",
+        modalHoursLabel: "ساعات العمل / المواعيد",
+        modalLocationLabel: "الموقع",
+        modalAboutHeading: "نظرة عامة والتجربة",
+        modalHighlightsHeading: "أبرز المميزات",
+        modalWhatsappBtn: "تواصل عبر واتساب",
+        modalSaveBtn: "حفظ في رحلتي",
+        modalSavedBtn: "محفوظ في رحلتي",
+        bookingFormTitle: "طلب حجز أو استفسار فوري",
+        bookingFormSub: "أرسل طلبك مباشرة لحجز رحلتك أو غرفتك أو طاولتك دون الحاجة لدفع مسبق.",
+        bookNamePlaceholder: "الاسم الكامل",
+        bookPhonePlaceholder: "رقم الهاتف / واتساب (+968 / +971)",
+        guests1: "شخص واحد",
+        guests2: "شخصان",
+        guests4: "4 أشخاص (عائلة)",
+        guests6: "6+ أشخاص (مجموعة)",
+        bookSubmitBtn: "تأكيد طلب الحجز",
+        bookSuccessTitle: "✓ تم إرسال طلبك بنجاح!",
+
+        drawerEyebrow: "برنامجك السياحي المخصص",
+        drawerTitle: "قائمة وجهاتي المحفوظة في خصب",
+        copyPlanBtn: "نسخ خطة الرحلة",
+        clearPlanBtn: "مسح القائمة",
+        copiedToast: "✓ تم نسخ خطة الرحلة إلى الحافظة!",
+
+        footerAbout: "بوابة سياحية متكاملة ثنائية اللغة تجمع أبرز المعالم الطبيعية، والقلاع التاريخية، وشركات الرحلات المرخصة، والفنادق، والمطاعم في ولاية خصب بمحافظة مسندم، سلطنة عُمان.",
+        footerQuickLinks: "أقسام الدليل",
+        footerContacts: "أرقام تهم السائح في عُمان",
+        emergencyPolice: "شرطة عُمان السلطانية / الطوارئ:",
+        tourismCallCenter: "مركز اتصال السياحة العُمانية:",
+        khasabAirport: "مطار خصب الدولي (KHS):",
+        footerCopyright: "© 2026 اكتشف خصب — بوابة مسندم السياحية، سلطنة عُمان.",
+        footerTagline: "صُمم لراحتك أثناء استكشاف نرويج العرب."
+      }
+    };
+
+    // -------------------- ESSENTIAL GUIDE TABS DATA (EN & AR) --------------------
+    const GUIDE_CONTENT = {
+      access: {
+        en: [
+          {
+            icon: "🚗",
+            title: "By Car from UAE (Dubai / Ras Al Khaimah)",
+            text: "A scenic 2.5 to 3-hour drive from Dubai via Ras Al Khaimah through the Al Darah / Tibat border crossing, followed by a breathtaking coastal highway hugging the cliffs of Musandam. Ensure your rental car has Oman insurance (Orange Card)."
+          },
+          {
+            icon: "✈️",
+            title: "By Air from Muscat (Oman Air)",
+            text: "Direct domestic flights operate regularly between Muscat International Airport (MCT) and Khasab Airport (KHS), taking approximately 1 hour with spectacular aerial views over the Hajar Mountains and Strait of Hormuz."
+          },
+          {
+            icon: "⛴️",
+            title: "By High-Speed Ferry (National Ferries Company)",
+            text: "Mwasalat ferries connect Shinas and Muscat to Khasab Port, offering comfortable passenger cabins and vehicle transport along the Musandam coastline."
+          }
+        ],
+        ar: [
+          {
+            icon: "🚗",
+            title: "بالسيارة من الإمارات (دبي / رأس الخيمة)",
+            text: "رحلة برية خلابة تستغرق من ساعتين ونصف إلى 3 ساعات من دبي عبر منفذ الدارة / تيبات الحدودي في رأس الخيمة، مروراً بالطريق الساحلي الساحر المحاذي لجبال مسندم. يرجى التأكد من توفر تأمين سلطنة عُمان للمركبة."
+          },
+          {
+            icon: "✈️",
+            title: "بالطائرة من مسقط (الطيران العُماني)",
+            text: "تتوفر رحلات جوية داخلية مباشرة ومنتظمة بين مطار مسقط الدولي (MCT) ومطار خصب (KHS) تستغرق حوالي ساعة واحدة مع إطلالات جوية رائعة على جبال الحجر ومضيق هرمز."
+          },
+          {
+            icon: "⛴️",
+            title: "بالعبّارات السريعة (مواصلات)",
+            text: "تربط عبّارات الشركة الوطنية للعبّارات كلاً من شناص ومسقط بميناء خصب، وتوفر مقاعد مريحة للمسافرين مع إمكانية شحن السيارات."
+          }
+        ]
+      },
+      season: {
+        en: [
+          {
+            icon: "🌤️",
+            title: "Peak Season: October to April (20°C – 28°C)",
+            text: "Ideal weather for full-day wooden dhow cruises in Khor Sham, snorkeling at Telegraph Island, Jebel Harim mountain safaris, and overnight beach camping under clear starry skies."
+          },
+          {
+            icon: "☀️",
+            title: "Summer Season: May to September (32°C – 40°C)",
+            text: "Warm coastal temperatures with calm, crystal-clear waters. Best enjoyed with morning dhow departures, cliffside infinity pools, air-conditioned 4WD tours, and sunset harbor dining."
+          }
+        ],
+        ar: [
+          {
+            icon: "🌤️",
+            title: "الموسم الذهبي: أكتوبر إلى أبريل (20° – 28° مئوية)",
+            text: "طقس مثالي لرحلات السفن التقليدية (الداو) في خور شم، والسباحة حول جزيرة التلغراف، ورحلات السفاري إلى جبل حريم، والتخييم الشاطئي تحت النجوم."
+          },
+          {
+            icon: "☀️",
+            title: "موسم الصيف: مايو إلى سبتمبر (32° – 40° مئوية)",
+            text: "أجواء ساحلية دافئة ومياه هادئة صافية. يُنصح بالرحلات البحرية الصباحية، والاستمتاع بمنتجعات خصب ومسابحها المطلة على البحر، وتناول العشاء على المرفأ وقت الغروب."
+          }
+        ]
+      },
+      tips: {
+        en: [
+          {
+            icon: "💱",
+            title: "Currency & Payments (OMR & AED Widely Accepted)",
+            text: "The official currency is the Omani Rial (1 OMR ≈ 2.60 USD ≈ 9.55 AED). Due to proximity to the UAE, UAE Dirhams (AED) are widely accepted across hotels, tour operators, and restaurants, alongside major credit cards."
+          },
+          {
+            icon: "🕌",
+            title: "Local Etiquette & Friday Hours",
+            text: "Oman is welcoming, safe, and respectful of tradition. Modest attire is appreciated in town and villages (swimwear is ideal on dhows and resort pools). Note that many shops pause between 11:30 AM and 2:00 PM on Fridays for prayer."
+          },
+          {
+            icon: "🛂",
+            title: "Passport & Border Documents",
+            text: "Always carry your original passport (valid for at least 6 months) and visa/residency documents when traveling to Khasab, especially when crossing overland via the UAE border checkpoints."
+          }
+        ],
+        ar: [
+          {
+            icon: "💱",
+            title: "العملة والدفع (الريال العُماني والدرهم الإماراتي)",
+            text: "العملة الرسمية هي الريال العُماني (1 ريال عُماني ≈ 9.55 درهم إماراتي ≈ 2.60 دولار). ونظراً لقرب خصب من الإمارات، يُقبل الدرهم الإماراتي على نطاق واسع في الفنادق وشركات السياحة والمطاعم بالإضافة للبطاقات البنكية."
+          },
+          {
+            icon: "🕌",
+            title: "الثقافة المحلية ومواعيد يوم الجمعة",
+            text: "تتميز سلطنة عُمان بالترحاب والأمان واحترام التقاليد. يُستحسن ارتداء ملابس محتشمة داخل المدينة والقرى (بينما تُناسب ملابس السباحة رحلات الداو ومسابح المنتجعات). تُغلق معظم المتاجر يوم الجمعة من 11:30 صباحاً حتى 2:00 ظهراً."
+          },
+          {
+            icon: "🛂",
+            title: "جواز السفر ووثائق العبور",
+            text: "احرص دائماً على حمل جواز السفر الأصلي (ساري المفعول لمدة 6 أشهر على الأقل) ووثائق الإقامة أو التأشيرة، خاصة عند السفر براً عبر المنافذ الحدودية."
+          }
+        ]
+      }
+    };
+
+    // -------------------- VERIFIED KHASAB LISTINGS DATABASE (24 ITEMS) --------------------
+    const LISTINGS = [
+      // === 1. ATTRACTIONS (6) ===
+      {
+        id: "att-1",
+        category: "attraction",
+        specialties: ["dhow", "family"],
+        priceTier: "moderate",
+        priceOMR: 18,
+        rating: 4.9,
+        featuredRank: 1,
+        phone: "+968 9910 2068",
+        gradient: "from-[#0B2538] via-[#0E7C7B] to-[#149E9C]",
+        icon: "⛵",
+        en: {
+          name: "Khor Sham & Telegraph Island",
+          subcat: "Fjord Cruise & Snorkeling",
+          priceLabel: "15 – 25 OMR (via Dhow)",
+          hours: "09:30 AM – 04:00 PM",
+          location: "Khor Sham Fjord (35 min by boat)",
+          desc: "Often called the 'Norway of Arabia', Khor Sham is a breathtaking 16-km turquoise fjord flanked by towering limestone mountains. Boats anchor near historic Telegraph Island—site of an 1864 British telegraph repeater station—for swimming, snorkeling among vibrant reef fish, and watching wild dolphins play in the wake.",
+          tags: ["Dolphin Watching", "Snorkeling", "1864 Telegraph Ruins", "Turquoise Fjord"]
+        },
+        ar: {
+          name: "خور شم وجزيرة التلغراف",
+          subcat: "رحلات الأخاديد البحرية والسباحة",
+          priceLabel: "15 – 25 ر.ع (عبر قوارب الداو)",
+          hours: "09:30 صباحاً – 04:00 مساءً",
+          location: "خور شم (35 دقيقة بالقارب)",
+          desc: "يُعرف خور شم بلقب «نرويج العرب»، وهو مضيق بحري ساحر يمتد لمسافة 16 كم تحيط به الجبال الجيرية الشاهقة. ترسو القوارب قرب جزيرة التلغراف التاريخية التي تضم أطلال محطة التلغراف البريطانية لعام 1864، للاستمتاع بالسباحة والغوص السطحي ومشاهدة الدلافين البرية.",
+          tags: ["مشاهدة الدلافين", "سباحة وغوص سطحي", "آثار 1864 التاريخية", "مياه فيروزية"]
+        }
+      },
+      {
+        id: "att-2",
+        category: "attraction",
+        specialties: ["mountain", "heritage"],
+        priceTier: "moderate",
+        priceOMR: 25,
+        rating: 4.8,
+        featuredRank: 2,
+        phone: "+968 9910 2068",
+        gradient: "from-[#3D2C1E] via-[#8C5828] to-[#C88A4B]",
+        icon: "⛰️",
+        en: {
+          name: "Jebel Harim (Mountain of Women)",
+          subcat: "Highest Peak in Musandam (2,087m)",
+          priceLabel: "20 – 35 OMR (4WD Safari)",
+          hours: "08:00 AM – 05:00 PM",
+          location: "Hajar Mountains, 45 km south of Khasab",
+          desc: "Rising 2,087 meters above sea level, Jebel Harim offers sweeping 360-degree panoramas over dramatic canyons, terraced mountain villages like Sayh, and ancient rock walls embedded with 250-million-year-old marine fossils of shells and prehistoric sea life.",
+          tags: ["2,087m Peak", "Ancient Marine Fossils", "4WD Mountain Safari", "Sayh Plateau"]
+        },
+        ar: {
+          name: "جبل حريم",
+          subcat: "أعلى قمة في مسندم (2,087 متر)",
+          priceLabel: "20 – 35 ر.ع (رحلة دفع رباعي)",
+          hours: "08:00 صباحاً – 05:00 مساءً",
+          location: "جبال الحجر، 45 كم جنوب خصب",
+          desc: "يرتفع جبل حريم 2,087 متراً فوق سطح البحر، ويوفر إطلالات بانورامية خلابة على الوديان السحيقة وقرية سيح الجبلية الخضراء، بالإضافة إلى صخور تضم أحافير بحرية متحجرة يعود عمرها إلى أكثر من 250 مليون عام.",
+          tags: ["قمة 2,087 متر", "أحافير بحرية قديمة", "سفاري الدفع الرباعي", "هضبة سيح"]
+        }
+      },
+      {
+        id: "att-3",
+        category: "attraction",
+        specialties: ["heritage", "family"],
+        priceTier: "budget",
+        priceOMR: 3,
+        rating: 4.7,
+        featuredRank: 3,
+        phone: "+968 2673 0555",
+        gradient: "from-[#5A3E28] via-[#9E6B3B] to-[#C88A4B]",
+        icon: "🏰",
+        en: {
+          name: "Khasab Castle (Khasab Fort)",
+          subcat: "17th-Century Coastal Fortress & Museum",
+          priceLabel: "3 OMR ($7.80) Entry",
+          hours: "08:00 AM – 04:00 PM (Sat–Thu)",
+          location: "Khasab Waterfront Corniche",
+          desc: "Built by the Portuguese in the early 17th century and restored by Oman’s Ministry of Heritage, Khasab Castle features a distinctive circular central tower, traditional Musandam boats (Al Battil & Al Zaruq), and interactive exhibits on local geology, bridal chambers, and coastal life.",
+          tags: ["Portuguese Fort", "Heritage Museum", "Traditional Omani Boats", "Family Friendly"]
+        },
+        ar: {
+          name: "قلعة خصب",
+          subcat: "حصن ساحلي ومتحف تراثي من القرن 17",
+          priceLabel: "3 ر.ع رسوم الدخول",
+          hours: "08:00 ص – 04:00 م (السبت – الخميس)",
+          location: "كورنيش خصب البحري",
+          desc: "بُنيت قلعة خصب في أوائل القرن السابع عشر وتم ترميمها لتصبح متحفاً متكاملاً يعرض تاريخ مسندم، وتتميز ببرجها الدائري المركزي وسفن البتيل والزاروق التقليدية وأجنحة الحرف اليدوية والبيت الجبلي القديم.",
+          tags: ["حصن تاريخي", "متحف التراث", "السفن العمانية التقليدية", "مناسب للعائلات"]
+        }
+      },
+      {
+        id: "att-4",
+        category: "attraction",
+        specialties: ["mountain", "beach"],
+        priceTier: "free",
+        priceOMR: 0,
+        rating: 4.9,
+        featuredRank: 4,
+        phone: "+968 800 77799",
+        gradient: "from-[#0B2538] via-[#125B6B] to-[#0E7C7B]",
+        icon: "🏞️",
+        en: {
+          name: "Khor Najd Viewpoint",
+          subcat: "Iconic Fjord Overlook",
+          priceLabel: "Free Public Access (4WD advised)",
+          hours: "Open 24 Hours (Best at Sunrise/Sunset)",
+          location: "25 km southeast of Khasab town",
+          desc: "One of the most photographed viewpoints in Oman, Khor Najd perches high above a secluded, mirror-still emerald fjord surrounded by rugged mountains, with a winding gravel track leading all the way down to the water’s edge.",
+          tags: ["Panoramic Overlook", "Photography Spot", "Emerald Fjord", "4WD Scenic Drive"]
+        },
+        ar: {
+          name: "مطل خور نجد",
+          subcat: "أشهر إطلالة بانورامية على الأخاديد البحرية",
+          priceLabel: "دخول مجاني (يُفضل دفع رباعي)",
+          hours: "مفتوح 24 ساعة (الأجمل عند الشروق والغروب)",
+          location: "25 كم جنوب شرق مدينة خصب",
+          desc: "يُعد مطل خور نجد من أكثر المواقع تصويراً في سلطنة عُمان، حيث يطل من ارتفاع شاهق على خور بحري فيروزي هادئ تحيط به الجبال من كل جانب، مع طريق جبلي ينحدر وصولاً إلى شاطئ الخور.",
+          tags: ["إطلالة بانورامية", "تصوير فوتوغرافي", "خور فيروزي", "طريق جبلي ساحر"]
+        }
+      },
+      {
+        id: "att-5",
+        category: "attraction",
+        specialties: ["beach", "family"],
+        priceTier: "free",
+        priceOMR: 0,
+        rating: 4.6,
+        featuredRank: 5,
+        phone: "+968 800 77799",
+        gradient: "from-[#0E7C7B] via-[#1B9AAA] to-[#48CAE4]",
+        icon: "🏖️",
+        en: {
+          name: "Bassa Beach",
+          subcat: "Public Sandy Beach & Picnic Bay",
+          priceLabel: "Free Public Access",
+          hours: "Open 24 Hours",
+          location: "3 km north of Khasab Port",
+          desc: "A serene, gently curving public beach framed by rugged mountains and clear Arabian Gulf waters. Popular for family picnics, sunset walks, kayaking, and overnight beach camping just minutes from central Khasab.",
+          tags: ["Clear Waters", "Sunset Spot", "Beach Camping", "5 Mins from Town"]
+        },
+        ar: {
+          name: "شاطئ بصّة",
+          subcat: "شاطئ عام رملي ومنتزه عائلي",
+          priceLabel: "دخول مجاني",
+          hours: "مفتوح 24 ساعة",
+          location: "3 كم شمال ميناء خصب",
+          desc: "شاطئ عام هادئ تحيط به الجبال الشاهقة ومياه الخليج الصافية، ويُعد الوجهة المفضلة للنزهات العائلية، والمشي وقت الغروب، والتجديف، والتخييم الشاطئي على بعد دقائق من وسط خصب.",
+          tags: ["مياه صافية", "إطلالة الغروب", "تخييم شاطئي", "قريب من المدينة"]
+        }
+      },
+      {
+        id: "att-6",
+        category: "attraction",
+        specialties: ["heritage", "dhow"],
+        priceTier: "luxury",
+        priceOMR: 45,
+        rating: 4.8,
+        featuredRank: 6,
+        phone: "+968 9933 0151",
+        gradient: "from-[#0B2538] via-[#1D4E6E] to-[#C88A4B]",
+        icon: "🚤",
+        en: {
+          name: "Kumzar Village",
+          subcat: "Remote Historic Strait of Hormuz Settlement",
+          priceLabel: "40 – 55 OMR (Speedboat Charter)",
+          hours: "08:00 AM – 04:00 PM (Guided Boat)",
+          location: "Northern tip of Musandam (45 min by speedboat)",
+          desc: "Accessible exclusively by sea at the strategic Strait of Hormuz, Kumzar is a storied fishing settlement nestled in a dramatic mountain amphitheater, famous for its warm hospitality and unique Kumzari language spoken nowhere else in the world.",
+          tags: ["Boat Access Only", "Strait of Hormuz", "Unique Kumzari Heritage", "Speedboat Adventure"]
+        },
+        ar: {
+          name: "قرية كمزار",
+          subcat: "قرية تاريخية معزولة عند مضيق هرمز",
+          priceLabel: "40 – 55 ر.ع (عبر القارب السريع)",
+          hours: "08:00 صباحاً – 04:00 مساءً",
+          location: "أقصى شمال مسندم (45 دقيقة بالقارب السريع)",
+          desc: "قرية صيد عريقة تقع عند مضيق هرمز الاستراتيجي ولا يمكن الوصول إليها إلا بحراً، وتشتهر بموقعها الفريد بين الجبال وكرم أهلها ولغتها الكمزارية الفريدة التي لا يتحدث بها في أي مكان آخر في العالم.",
+          tags: ["الوصول بالقارب فقط", "مضيق هرمز", "تراث كمزاري فريد", "مغامرة بحرية"]
+        }
+      },
+
+      // === 2. TOURIST COMPANIES & OPERATORS (6) ===
+      {
+        id: "tour-1",
+        category: "tour",
+        specialties: ["dhow", "mountain", "family"],
+        priceTier: "moderate",
+        priceOMR: 20,
+        rating: 4.9,
+        featuredRank: 1,
+        phone: "+968 9910 2068",
+        gradient: "from-[#0B2538] via-[#0E7C7B] to-[#C88A4B]",
+        icon: "🧭",
+        en: {
+          name: "Khasab Travel & Tours",
+          subcat: "Premier Dhow Cruises & Jebel Harim Safaris",
+          priceLabel: "From 18 OMR ($47) / person",
+          hours: "07:30 AM – 09:00 PM Daily",
+          location: "Khasab Harbor & Souq Road",
+          desc: "One of Musandam’s most established licensed tour operators offering full-day and half-day traditional Omani wooden dhow cruises to Khor Sham, onboard buffet lunch, snorkeling gear, Jebel Harim 4WD safaris, and overnight beach camping.",
+          tags: ["Full-Day Dhow Cruise", "Onboard Lunch", "Jebel Harim 4WD", "Overnight Camping"]
+        },
+        ar: {
+          name: "خصب للسفر والسياحة",
+          subcat: "رحلات الداو التقليدية وسفاري جبل حريم",
+          priceLabel: "تبدأ من 18 ر.ع للشخص",
+          hours: "07:30 صباحاً – 09:00 مساءً يومياً",
+          location: "ميناء خصب وشارع السوق",
+          desc: "من أعرق شركات السياحة المرخصة في مسندم، تقدم رحلات بحرية ليوم كامل ونصف يوم على متن سفن الداو الخشبية التقليدية إلى خور شم مع بوفيه غداء ومعدات سباحة، بالإضافة إلى رحلات جبل حريم والتخييم الشاطئي.",
+          tags: ["رحلة داو ليوم كامل", "بوفيه غداء على القارب", "سفاري جبل حريم", "تخييم شاطئي"]
+        }
+      },
+      {
+        id: "tour-2",
+        category: "tour",
+        specialties: ["dhow", "family"],
+        priceTier: "moderate",
+        priceOMR: 18,
+        rating: 4.9,
+        featuredRank: 2,
+        phone: "+968 9933 0151",
+        gradient: "from-[#0E7C7B] via-[#133752] to-[#0B2538]",
+        icon: "🐬",
+        en: {
+          name: "Dolphin Khasab Tours",
+          subcat: "Wooden Dhow Cruises & Dolphin Watching",
+          priceLabel: "From 16 OMR ($42) / person",
+          hours: "08:00 AM – 08:30 PM Daily",
+          location: "Khasab Marina / Port Area",
+          desc: "Renowned for personalized hospitality aboard spacious cushioned Omani dhows. Specializes in dolphin-spotting excursions, Telegraph & Seebi Island snorkeling, kayaking, and seamless UAE border pickup assistance.",
+          tags: ["Dolphin Spotting", "Telegraph & Seebi Islands", "UAE Transfer Support", "Cushioned Dhows"]
+        },
+        ar: {
+          name: "دولفين خصب للسياحة",
+          subcat: "رحلات الداو الخشبي ومشاهدة الدلافين",
+          priceLabel: "تبدأ من 16 ر.ع للشخص",
+          hours: "08:00 صباحاً – 08:30 مساءً يومياً",
+          location: "مارينا وميناء خصب",
+          desc: "تشتهر بالضيافة العمانية الأصيلة على متن قوارب الداو المجهزة بالجلسات المريحة، وتتخصص في رحلات مشاهدة الدلافين، والسباحة حول جزيرتي التلغراف وسيبي، والتجديف، وتنسيق النقل من الإمارات.",
+          tags: ["مشاهدة الدلافين", "جزيرة التلغراف وسيبي", "تنسيق النقل من الإمارات", "قوارب داو مريحة"]
+        }
+      },
+      {
+        id: "tour-3",
+        category: "tour",
+        specialties: ["dhow", "mountain"],
+        priceTier: "moderate",
+        priceOMR: 25,
+        rating: 4.8,
+        featuredRank: 3,
+        phone: "+968 9384 2629",
+        gradient: "from-[#061724] via-[#0E7C7B] to-[#149E9C]",
+        icon: "🤿",
+        en: {
+          name: "Musandam Sea Adventure Travel & Tourism",
+          subcat: "Scuba Diving, Kayaking & Fjord Expeditions",
+          priceLabel: "From 22 OMR ($57) / person",
+          hours: "08:00 AM – 08:00 PM Daily",
+          location: "Al Hajar Street, Khasab",
+          desc: "Adventure-focused marine and mountain operator offering guided scuba diving across Musandam’s coral reefs, sea kayaking, dhow cruises, and customized multi-day group itineraries.",
+          tags: ["Scuba Diving", "Sea Kayaking", "Coral Reefs", "Custom Group Tours"]
+        },
+        ar: {
+          name: "مغامرات بحر مسندم للسفر والسياحة",
+          subcat: "الغوص، التجديف، واستكشاف الأخاديد",
+          priceLabel: "تبدأ من 22 ر.ع للشخص",
+          hours: "08:00 صباحاً – 08:00 مساءً يومياً",
+          location: "شارع الحجر، خصب",
+          desc: "شركة متخصصة في المغامرات البحرية والجبلية، تقدم رحلات الغوص في الشعاب المرجانية لمسندم، والتجديف بقوارب الكاياك، ورحلات الداو، وبرامج سياحية مخصصة للمجموعات.",
+          tags: ["غوص سكوبا", "تجديف كاياك", "شعاب مرجانية", "برامج مخصصة"]
+        }
+      },
+      {
+        id: "tour-4",
+        category: "tour",
+        specialties: ["dhow", "beach", "family"],
+        priceTier: "moderate",
+        priceOMR: 22,
+        rating: 4.8,
+        featuredRank: 4,
+        phone: "+968 9918 8691",
+        gradient: "from-[#133752] via-[#2A6F97] to-[#C88A4B]",
+        icon: "⛺",
+        en: {
+          name: "Ahlam Musandam Tours",
+          subcat: "Private Dhow Charters & Beach Camping",
+          priceLabel: "From 20 OMR ($52) / person",
+          hours: "08:00 AM – 09:00 PM Daily",
+          location: "Khasab Port Corniche",
+          desc: "Tailored private boat charters, romantic sunset cruises, and fully equipped overnight beach camping experiences with barbecue dinners, tents, and morning fjord swims.",
+          tags: ["Private Charters", "Overnight Beach Camp", "BBQ Dinner", "Sunset Cruises"]
+        },
+        ar: {
+          name: "أحلام مسندم للسياحة",
+          subcat: "تأجير قوارب خاصة والتخييم الشاطئي",
+          priceLabel: "تبدأ من 20 ر.ع للشخص",
+          hours: "08:00 صباحاً – 09:00 مساءً يومياً",
+          location: "كورنيش ميناء خصب",
+          desc: "تقدم رحلات قوارب خاصة، ورحلات غروب الشمس، وتجارب تخييم ليلية متكاملة على الشواطئ المعزولة تشمل الخيام وعشاء المشويات والسباحة الصباحية في الخور.",
+          tags: ["قوارب خاصة", "تخييم ليلي", "عشاء مشويات", "رحلات الغروب"]
+        }
+      },
+      {
+        id: "tour-5",
+        category: "tour",
+        specialties: ["dhow", "family"],
+        priceTier: "budget",
+        priceOMR: 15,
+        rating: 4.7,
+        featuredRank: 5,
+        phone: "+968 2673 0783",
+        gradient: "from-[#0E7C7B] via-[#0B2538] to-[#133752]",
+        icon: "🎣",
+        en: {
+          name: "Khasab Beach Tours",
+          subcat: "Sport Fishing, Speedboats & Family Dhows",
+          priceLabel: "From 15 OMR ($39) / person",
+          hours: "07:30 AM – 08:00 PM Daily",
+          location: "Near Bassa Beach & Khasab Port",
+          desc: "Friendly local operator offering half-day and full-day fjord cruises, traditional hand-line fishing trips, banana boat rides, and speedboat transfers to remote coves.",
+          tags: ["Fishing Trips", "Speedboats", "Half-Day Cruises", "Great Value"]
+        },
+        ar: {
+          name: "جولات شاطئ خصب",
+          subcat: "رحلات الصيد والقوارب السريعة والداو",
+          priceLabel: "تبدأ من 15 ر.ع للشخص",
+          hours: "07:30 صباحاً – 08:00 مساءً يومياً",
+          location: "قرب شاطئ بصة وميناء خصب",
+          desc: "مشغل سياحي محلي يقدم رحلات بحرية لنصف يوم ويوم كامل، ورحلات صيد الأسماك التقليدية، والقوارب السريعة للوصول إلى الخلجان الهادئة بأسعار مناسبة للعائلات.",
+          tags: ["رحلات صيد", "قوارب سريعة", "رحلات نصف يوم", "أسعار مناسبة"]
+        }
+      },
+      {
+        id: "tour-6",
+        category: "tour",
+        specialties: ["mountain", "beach"],
+        priceTier: "moderate",
+        priceOMR: 30,
+        rating: 4.9,
+        featuredRank: 6,
+        phone: "+968 2673 1518",
+        gradient: "from-[#8C5828] via-[#C88A4B] to-[#0E7C7B]",
+        icon: "🪂",
+        en: {
+          name: "Oman Adventure Centre — Khasab Zipline",
+          subcat: "World's Longest Over-Water Zipline",
+          priceLabel: "From 28 OMR ($73) / flight",
+          hours: "09:00 AM – 05:00 PM (Tue–Sun)",
+          location: "Jebel Fitt / Atana Khasab Cliffside",
+          desc: "Soar 1,800 meters across Khor Qadi and the Arabian Sea at speeds up to 80 km/h—certified by Guinness World Records as the world’s longest over-water zipline, launching from Jebel Fitt directly to Atana Khasab.",
+          tags: ["Guinness World Record", "1,800m Over Water", "Adrenaline Rush", "Safety Certified"]
+        },
+        ar: {
+          name: "مركز مغامرات عُمان — المسار الانزلاقي",
+          subcat: "أطول مسار انزلاقي فوق الماء في العالم",
+          priceLabel: "تبدأ من 28 ر.ع للتجربة",
+          hours: "09:00 صباحاً – 05:00 مساءً (الثلاثاء – الأحد)",
+          location: "جبل فِت / منحدر أتانا خصب",
+          desc: "حلّق لمسافة 1,800 متر فوق مياه خور قدى وبحر العرب بسرعة تصل إلى 80 كم/ساعة في تجربة مسجلة بموسوعة غينيس كأطول مسار انزلاقي فوق الماء في العالم.",
+          tags: ["موسوعة غينيس", "1,800 متر فوق الماء", "مغامرة وتشويق", "معايير أمان عالمية"]
+        }
+      },
+
+      // === 3. HOTELS & RESORTS (6) ===
+      {
+        id: "hot-1",
+        category: "hotel",
+        specialties: ["beach", "family"],
+        priceTier: "luxury",
+        priceOMR: 58,
+        rating: 4.8,
+        featuredRank: 1,
+        phone: "+968 2673 0777",
+        gradient: "from-[#0B2538] via-[#133752] to-[#0E7C7B]",
+        icon: "🏨",
+        en: {
+          name: "Atana Khasab Hotel",
+          subcat: "4-Star Cliffside Resort & Dive Center",
+          priceLabel: "From 55 OMR ($143) / night",
+          hours: "24-Hour Front Desk • Check-in 3:00 PM",
+          location: "Coastal Cliff Road, 3 km from Khasab Port",
+          desc: "Perched dramatically on a rocky cliff overlooking the Strait of Hormuz, Atana Khasab features contemporary Omani-styled rooms with private sea-view balconies, an infinity cliff pool, PADI dive center, and Al Mawra restaurant.",
+          tags: ["Cliffside Infinity Pool", "Private Sea Balconies", "PADI Dive Center", "4-Star Luxury"]
+        },
+        ar: {
+          name: "فندق أتانا خصب",
+          subcat: "منتجع 4 نجوم على الجرف الصخري ومركز غوص",
+          priceLabel: "تبدأ من 55 ر.ع / ليلة",
+          hours: "استقبال 24 ساعة • تسجيل الدخول 3:00 م",
+          location: "الطريق الساحلي، 3 كم من ميناء خصب",
+          desc: "يقع فندق أتانا خصب على جرف صخري شاهق يطل مباشرة على مضيق هرمز، ويضم غرفاً عصرية بلمسات عمانية وشرفات خاصة مطلة على البحر، ومسبحاً بانورامياً، ومركز غوص معتمد، ومطعم المورة.",
+          tags: ["مسبح مطل على البحر", "شرفات بحرية خاصة", "مركز غوص معتمد", "منتجع 4 نجوم"]
+        }
+      },
+      {
+        id: "hot-2",
+        category: "hotel",
+        specialties: ["beach", "heritage", "family"],
+        priceTier: "luxury",
+        priceOMR: 62,
+        rating: 4.9,
+        featuredRank: 2,
+        phone: "+968 2673 0888",
+        gradient: "from-[#C88A4B] via-[#8C5828] to-[#0B2538]",
+        icon: "🌴",
+        en: {
+          name: "Atana Musandam Resort",
+          subcat: "4-Star Waterfront Village-Style Resort",
+          priceLabel: "From 60 OMR ($156) / night",
+          hours: "24-Hour Front Desk • Check-in 3:00 PM",
+          location: "Khasab Waterfront & Marina Lagoon",
+          desc: "Designed like a traditional coastal Omani village with low-rise stone villas winding around tranquil saltwater lagoons, Atana Musandam offers luxury suites, wellness spa, outdoor pool, and direct marina access for dhow departures.",
+          tags: ["Omani Village Design", "Waterfront Lagoon", "Luxury Spa & Pool", "Marina Access"]
+        },
+        ar: {
+          name: "منتجع أتانا مسندم",
+          subcat: "منتجع 4 نجوم فاخر على الواجهة البحرية",
+          priceLabel: "تبدأ من 60 ر.ع / ليلة",
+          hours: "استقبال 24 ساعة • تسجيل الدخول 3:00 م",
+          location: "الواجهة البحرية ومارينا خصب",
+          desc: "صُمم المنتجع على طراز القرى الساحلية العمانية التقليدية بفلل حجرية أنيقة تحيط بها القنوات المائية، ويوفر أجنحة فاخرة ومنتجعاً صحياً ومسبحاً خارجياً ووصولاً مباشراً إلى مرسى القوارب.",
+          tags: ["تصميم القرية العمانية", "إطلالة على المارينا", "سبا ومسبح فاخر", "مثالي للعائلات"]
+        }
+      },
+      {
+        id: "hot-3",
+        category: "hotel",
+        specialties: ["family"],
+        priceTier: "moderate",
+        priceOMR: 28,
+        rating: 4.5,
+        featuredRank: 3,
+        phone: "+968 2673 0222",
+        gradient: "from-[#133752] via-[#2B5876] to-[#4E4376]",
+        icon: "🏢",
+        en: {
+          name: "Diwan Al Amir",
+          subcat: "Modern Central City Hotel",
+          priceLabel: "From 26 OMR ($68) / night",
+          hours: "24-Hour Front Desk",
+          location: "Central Khasab, near Souq & Restaurants",
+          desc: "A clean, contemporary hotel in the heart of Khasab town within walking distance of local restaurants, cafes, and Khasab Castle. Offers comfortable air-conditioned rooms, free Wi-Fi, and easy parking.",
+          tags: ["Central Location", "Walk to Dining", "Modern Rooms", "Great Value"]
+        },
+        ar: {
+          name: "ديوان الأمير",
+          subcat: "فندق عصري في قلب مدينة خصب",
+          priceLabel: "تبدأ من 26 ر.ع / ليلة",
+          hours: "استقبال 24 ساعة",
+          location: "وسط خصب، بالقرب من السوق والمطاعم",
+          desc: "فندق حديث ومريح في قلب مدينة خصب على بعد خطوات من المطاعم والمقاهي وقلعة خصب، ويوفر غرفاً عصرية مكيفة وخدمة واي فاي مجانية ومواقف سيارات.",
+          tags: ["موقع مركزي", "قريب من المطاعم", "غرف عصرية", "قيمة ممتازة"]
+        }
+      },
+      {
+        id: "hot-4",
+        category: "hotel",
+        specialties: ["mountain", "family"],
+        priceTier: "moderate",
+        priceOMR: 32,
+        rating: 4.6,
+        featuredRank: 4,
+        phone: "+968 2673 0440",
+        gradient: "from-[#2D4739] via-[#0E7C7B] to-[#133752]",
+        icon: "🏔️",
+        en: {
+          name: "Esra Hotel Apartments",
+          subcat: "Spacious Mountain-View Serviced Apartments",
+          priceLabel: "From 30 OMR ($78) / night",
+          hours: "24-Hour Front Desk",
+          location: "Al Hajar District, Khasab",
+          desc: "Ideal for families and longer stays, Esra Hotel Apartments offers 1- and 2-bedroom suites with full kitchenettes, dramatic Hajar Mountain views, and a refreshing outdoor swimming pool.",
+          tags: ["1 & 2 Bedroom Suites", "Full Kitchenette", "Outdoor Pool", "Mountain Views"]
+        },
+        ar: {
+          name: "إسراء للشقق الفندقية",
+          subcat: "شقق فندقية واسعة بإطلالة جبلية",
+          priceLabel: "تبدأ من 30 ر.ع / ليلة",
+          hours: "استقبال 24 ساعة",
+          location: "حي الحجر، خصب",
+          desc: "خيار مثالي للعائلات والإقامات الطويلة، حيث توفر أجنحة من غرفة وغرفتي نوم مع مطبخ متكامل وإطلالات خلابة على جبال الحجر ومسبح خارجي.",
+          tags: ["أجنحة عائلية واسعة", "مطبخ متكامل", "مسبح خارجي", "إطلالة جبلية"]
+        }
+      },
+      {
+        id: "hot-5",
+        category: "hotel",
+        specialties: ["beach", "family"],
+        priceTier: "moderate",
+        priceOMR: 28,
+        rating: 4.5,
+        featuredRank: 5,
+        phone: "+968 9234 5510",
+        gradient: "from-[#0E7C7B] via-[#1B9AAA] to-[#0B2538]",
+        icon: "🌊",
+        en: {
+          name: "Alhama Hotel Apartments",
+          subcat: "Beachfront Family Apartments",
+          priceLabel: "From 25 OMR ($65) / night",
+          hours: "24-Hour Reception",
+          location: "Bassa Coastal Road, Khasab",
+          desc: "Located right along the shoreline near Bassa Beach, Alhama offers welcoming self-catering apartments, sea breezes, a children’s play area, and direct beach access.",
+          tags: ["Direct Beach Access", "Kids Playground", "Self-Catering", "Sea Views"]
+        },
+        ar: {
+          name: "الحمى للشقق الفندقية",
+          subcat: "شقق فندقية عائلية على الشاطئ مباشرة",
+          priceLabel: "تبدأ من 25 ر.ع / ليلة",
+          hours: "استقبال 24 ساعة",
+          location: "طريق شاطئ بصة الساحلي، خصب",
+          desc: "تقع مباشرة على الواجهة البحرية بالقرب من شاطئ بصة، وتوفر شققاً فندقية مريحة مع منطقة ألعاب للأطفال ووصول مباشر إلى الشاطئ.",
+          tags: ["وصول مباشر للشاطئ", "منطقة ألعاب أطفال", "مطبخ مجهز", "إطلالة بحرية"]
+        }
+      },
+      {
+        id: "hot-6",
+        category: "hotel",
+        specialties: ["family"],
+        priceTier: "budget",
+        priceOMR: 22,
+        rating: 4.3,
+        featuredRank: 6,
+        phone: "+968 2673 0267",
+        gradient: "from-[#4A5568] via-[#2D3748] to-[#0B2538]",
+        icon: "🛏️",
+        en: {
+          name: "Khasab Hotel",
+          subcat: "Classic Garden & Pool Stay",
+          priceLabel: "From 20 OMR ($52) / night",
+          hours: "24-Hour Reception",
+          location: "Airport Road, Khasab",
+          desc: "A friendly, budget-conscious classic hotel featuring palm-shaded gardens, an outdoor pool, on-site dining, and convenient proximity to Khasab Airport (KHS).",
+          tags: ["Budget Friendly", "Outdoor Pool & Garden", "Near Khasab Airport", "Free Parking"]
+        },
+        ar: {
+          name: "فندق خصب",
+          subcat: "إقامة كلاسيكية اقتصادية مع مسبح وحديقة",
+          priceLabel: "تبدأ من 20 ر.ع / ليلة",
+          hours: "استقبال 24 ساعة",
+          location: "طريق المطار، خصب",
+          desc: "فندق كلاسيكي مريح وبأسعار اقتصادية يتميز بحديقة نخيل ومسبح خارجي ومطعم، ويقع بالقرب من مطار خصب الدولي.",
+          tags: ["أسعار اقتصادية", "مسبح وحديقة", "قريب من المطار", "مواقف مجانية"]
+        }
+      },
+
+      // === 4. RESTAURANTS & DINING (6) ===
+      {
+        id: "res-1",
+        category: "restaurant",
+        specialties: ["seafood", "family"],
+        priceTier: "budget",
+        priceOMR: 6,
+        rating: 4.8,
+        featuredRank: 1,
+        phone: "+968 2673 0912",
+        gradient: "from-[#0B2538] via-[#0E7C7B] to-[#C88A4B]",
+        icon: "🦞",
+        en: {
+          name: "Aroos Musandam Restaurant",
+          subcat: "Top-Rated Omani & Grilled Seafood Dining",
+          priceLabel: "4 – 10 OMR ($10 – $26) / person",
+          hours: "11:30 AM – 11:30 PM Daily",
+          location: "Central Khasab Main Street",
+          desc: "Beloved by travelers and locals alike, Aroos Musandam serves freshly caught Arabian Gulf kingfish, charcoal-grilled prawns, traditional Omani Majboos rice, and generous family platters.",
+          tags: ["Fresh Grilled Seafood", "Omani Majboos", "Family Dining Hall", "Generous Portions"]
+        },
+        ar: {
+          name: "مطعم عروس مسندم",
+          subcat: "مأكولات بحرية مشوية وأطباق عمانية",
+          priceLabel: "4 – 10 ر.ع للشخص",
+          hours: "11:30 صباحاً – 11:30 مساءً يومياً",
+          location: "الشارع العام، وسط خصب",
+          desc: "من أشهر مطاعم خصب وأعلاها تقييماً، يشتهر بتقديم الأسماك الطازجة المشوية على الفحم والروبيان ومجبوس اللحم والدجاج العماني الأصيل في صالات عائلية مريحة.",
+          tags: ["مأكولات بحرية طازجة", "مجبوس عماني", "جلسات عائلية", "كميات وفيرة"]
+        }
+      },
+      {
+        id: "res-2",
+        category: "restaurant",
+        specialties: ["seafood", "family"],
+        priceTier: "budget",
+        priceOMR: 7,
+        rating: 4.7,
+        featuredRank: 2,
+        phone: "+968 9944 8120",
+        gradient: "from-[#8C5828] via-[#C88A4B] to-[#0B2538]",
+        icon: "🦐",
+        en: {
+          name: "Al Shamalia Grill & Restaurant",
+          subcat: "Charcoal Seafood, Lobster & Arabian Grills",
+          priceLabel: "5 – 12 OMR ($13 – $31) / person",
+          hours: "12:00 PM – 12:00 AM Daily",
+          location: "Khasab Souq & Commercial District",
+          desc: "Famous for its live-display catch of the day—choose your fresh Musandam lobster, hammour, or sea bream to be marinated in aromatic spices and grilled over open charcoal.",
+          tags: ["Fresh Musandam Lobster", "Catch of the Day", "Charcoal Grills", "Late Night Dining"]
+        },
+        ar: {
+          name: "مطعم ومشاوي الشمالية",
+          subcat: "استاكوزا طازجة ومشاوي بحرية وعربية",
+          priceLabel: "5 – 12 ر.ع للشخص",
+          hours: "12:00 ظهراً – 12:00 منتصف الليل",
+          location: "منطقة السوق التجاري، خصب",
+          desc: "يشتهر بعرض صيد اليوم الطازج حيث يمكنك اختيار الاستاكوزا أو الهامور أو الشعري ليُتبل بالبهارات الخاصة ويُشوى مباشرة على الفحم.",
+          tags: ["استاكوزا مسندم طازجة", "صيد اليوم", "مشويات على الفحم", "مفتوح لمنتصف الليل"]
+        }
+      },
+      {
+        id: "res-3",
+        category: "restaurant",
+        specialties: ["seafood", "heritage"],
+        priceTier: "budget",
+        priceOMR: 6,
+        rating: 4.7,
+        featuredRank: 3,
+        phone: "+968 9921 3405",
+        gradient: "from-[#0E7C7B] via-[#133752] to-[#061724]",
+        icon: "🐟",
+        en: {
+          name: "Amjad Restaurant",
+          subcat: "Authentic Omani Seafood & Traditional Rice",
+          priceLabel: "4 – 9 OMR ($10 – $23) / person",
+          hours: "11:30 AM – 11:00 PM Daily",
+          location: "Near Khasab Port Road",
+          desc: "A local culinary institution celebrated for tender slipper lobster, spiced kingfish steak, biryani, and authentic Omani hospitality just minutes from the dhow harbor.",
+          tags: ["Slipper Lobster", "Spiced Kingfish", "Authentic Omani", "Near Harbor"]
+        },
+        ar: {
+          name: "مطعم أمجد",
+          subcat: "مأكولات بحرية عمانية تقليدية وأطباق الأرز",
+          priceLabel: "4 – 9 ر.ع للشخص",
+          hours: "11:30 صباحاً – 11:00 مساءً يومياً",
+          location: "قرب طريق ميناء خصب",
+          desc: "وجهة محلية معروفة بتقديم أم الربيان (الاستاكوزا المسطحة) وشرائح الكنعد المتبلة والبرياني بضيافة عمانية أصيلة على بعد دقائق من الميناء.",
+          tags: ["أم الربيان", "سمك كنعد مشوي", "مطبخ عماني أصيل", "قريب من الميناء"]
+        }
+      },
+      {
+        id: "res-4",
+        category: "restaurant",
+        specialties: ["beach", "family"],
+        priceTier: "moderate",
+        priceOMR: 10,
+        rating: 4.8,
+        featuredRank: 4,
+        phone: "+968 9512 7780",
+        gradient: "from-[#133752] via-[#0E7C7B] to-[#DFA366]",
+        icon: "🥙",
+        en: {
+          name: "Fanr Musandam Turkish Restaurant",
+          subcat: "Harbor-Side Rooftop Terrace & Turkish Grills",
+          priceLabel: "7 – 14 OMR ($18 – $36) / person",
+          hours: "12:00 PM – 12:00 AM Daily",
+          location: "Khasab Harbor Waterfront",
+          desc: "Enjoy panoramic views of the illuminated Khasab harbor from the rooftop terrace while savoring sizzling Turkish lamb chops, Adana kebabs, wood-fired pide, and fresh pomegranate juices.",
+          tags: ["Harbor Rooftop View", "Turkish Kebabs & Pide", "Fresh Juices", "Evening Atmosphere"]
+        },
+        ar: {
+          name: "مطعم فنر مسندم التركي",
+          subcat: "تراس مطل على الميناء ومشاوي تركية",
+          priceLabel: "7 – 14 ر.ع للشخص",
+          hours: "12:00 ظهراً – 12:00 منتصف الليل",
+          location: "واجهة ميناء خصب البحرية",
+          desc: "استمتع بإطلالة بانورامية رائعة على ميناء خصب من التراس العلوي مع تشكيلة من الكباب التركي وريش الغنم والفطائر التركية والعصائر الطازجة.",
+          tags: ["تراس مطل على الميناء", "مشويات وفطائر تركية", "عصائر طازجة", "أجواء مسائية رائعة"]
+        }
+      },
+      {
+        id: "res-5",
+        category: "restaurant",
+        specialties: ["heritage", "family"],
+        priceTier: "budget",
+        priceOMR: 5,
+        rating: 4.6,
+        featuredRank: 5,
+        phone: "+968 9938 4419",
+        gradient: "from-[#5A3E28] via-[#C88A4B] to-[#8C5828]",
+        icon: "🍲",
+        en: {
+          name: "Khasab Castle / Wadi Qada Restaurant",
+          subcat: "Family-Owned Omani & Persian Cuisine",
+          priceLabel: "3 – 8 OMR ($8 – $21) / person",
+          hours: "11:00 AM – 11:00 PM Daily",
+          location: "Wadi Qada Road, near Khasab Fort",
+          desc: "A warm, family-run eatery blending Musandam’s historic Persian-Gulf culinary ties—serving saffron-infused zereshk polo, koobideh kebabs, Omani stews, and freshly baked flatbreads.",
+          tags: ["Omani & Persian Fusion", "Saffron Rice & Kebabs", "Family Owned", "Near Khasab Castle"]
+        },
+        ar: {
+          name: "مطعم قلعة خصب — وادي قدى",
+          subcat: "مأكولات عمانية وفارسية تقليدية",
+          priceLabel: "3 – 8 ر.ع للشخص",
+          hours: "11:00 صباحاً – 11:00 مساءً يومياً",
+          location: "طريق وادي قدى، قرب قلعة خصب",
+          desc: "مطعم عائلي دافئ يجمع بين النكهات العمانية والفارسية العريقة في مسندم، ويقدم الأرز بالزعفران والكباب واليخنات العمانية والخبز الطازج.",
+          tags: ["نكهات عمانية وفارسية", "أرز بالزعفران وكباب", "إدارة عائلية", "قرب قلعة خصب"]
+        }
+      },
+      {
+        id: "res-6",
+        category: "restaurant",
+        specialties: ["seafood", "beach"],
+        priceTier: "moderate",
+        priceOMR: 16,
+        rating: 4.9,
+        featuredRank: 6,
+        phone: "+968 2673 0777",
+        gradient: "from-[#0B2538] via-[#1D4E6E] to-[#0E7C7B]",
+        icon: "🥂",
+        en: {
+          name: "Al Mawra Restaurant at Atana Khasab",
+          subcat: "Cliffside Fine Dining & Omani Breakfast",
+          priceLabel: "12 – 22 OMR ($31 – $57) / person",
+          hours: "07:00 AM – 10:30 PM Daily",
+          location: "Atana Khasab Hotel, Coastal Cliff",
+          desc: "All-day signature dining overlooking the Gulf of Oman. Features an acclaimed Omani and international breakfast buffet, fresh seafood grills, and candlelit terrace dinners above the waves.",
+          tags: ["Cliffside Sea Panorama", "Signature Omani Breakfast", "Fine Dining", "Terrace Seating"]
+        },
+        ar: {
+          name: "مطعم المورة — فندق أتانا خصب",
+          subcat: "تجربة طعام راقية بإطلالة بانورامية على البحر",
+          priceLabel: "12 – 22 ر.ع للشخص",
+          hours: "07:00 صباحاً – 10:30 مساءً يومياً",
+          location: "فندق أتانا خصب، الجرف الساحلي",
+          desc: "مطعم راقٍ يطل مباشرة على مياه الخليج من أعلى الجرف الصخري، ويشتهر ببوفيه الإفطار العماني والعالمي الغني وأطباق المأكولات البحرية الفاخرة.",
+          tags: ["إطلالة بحرية بانورامية", "إفطار عماني فاخر", "تجربة طعام راقية", "جلسات خارجية"]
+        }
+      }
+    ];
+
+    // -------------------- APPLICATION STATE --------------------
+    let currentLang = 'en';
+    let activeCategory = 'all';
+    let searchQuery = '';
+    let activeGuideTab = 'access';
+    let savedIds = ['att-1', 'tour-1', 'hot-1']; // Pre-seeded helpful starter trip
+    let selectedCurrency = 'OMR';
+    let activeModalItem = null;
+
+    const CURRENCY_RATES = {
+      OMR: { rate: 1, symbol: 'OMR', arSymbol: 'ر.ع' },
+      AED: { rate: 9.55, symbol: 'AED', arSymbol: 'د.إ' },
+      USD: { rate: 2.60, symbol: 'USD', arSymbol: '$' }
+    };
+
+    // -------------------- INITIALIZATION --------------------
+    document.addEventListener('DOMContentLoaded', () => {
+      // Set default date in booking simulator to tomorrow
+      const tomorrow = new Date();
+      tomorrow.setDate(tomorrow.getDate() + 1);
+      const dateInput = document.getElementById('book-date');
+      if (dateInput) {
+        dateInput.value = tomorrow.toISOString().split('T')[0];
+      }
+
+      renderAll();
+    });
+
+    // -------------------- BILINGUAL SWITCHING (EN <-> AR WITH RTL/LTR) --------------------
+    function toggleLanguage() {
+      currentLang = currentLang === 'en' ? 'ar' : 'en';
+      const htmlEl = document.documentElement;
+      htmlEl.setAttribute('lang', currentLang);
+      htmlEl.setAttribute('dir', currentLang === 'ar' ? 'rtl' : 'ltr');
+
+      renderAll();
+    }
+
+    function renderAll() {
+      const dict = I18N[currentLang];
+
+      // Update Brand & Toggle Button
+      document.getElementById('brand-title').textContent = dict.brandTitle;
+      document.getElementById('brand-subtitle').textContent = dict.brandSubtitle;
+      document.getElementById('lang-btn-label').textContent = dict.langBtnLabel;
+
+      // Update all data-i18n text elements
+      document.querySelectorAll('[data-i18n]').forEach((el) => {
+        const key = el.getAttribute('data-i18n');
+        if (dict[key] && typeof dict[key] === 'string') {
+          el.textContent = dict[key];
+        }
+      });
+
+      // Update all data-i18n-placeholder attributes
+      document.querySelectorAll('[data-i18n-placeholder]').forEach((el) => {
+        const key = el.getAttribute('data-i18n-placeholder');
+        if (dict[key]) {
+          el.setAttribute('placeholder', dict[key]);
+        }
+      });
+
+      // Re-render dynamic components
+      applyFilters();
+      renderGuideTab();
+      renderSavedShortlist();
+    }
+
+    // -------------------- DIRECTORY FILTERING & RENDERING --------------------
+    function setCategory(cat) {
+      activeCategory = cat;
+
+      // Update active button styling
+      document.querySelectorAll('.cat-tab').forEach((btn) => {
+        btn.classList.remove('bg-navy', 'text-white', 'shadow-sm');
+        btn.classList.add('bg-sand', 'text-navy');
+      });
+
+      const activeBtn = document.getElementById(`tab-${cat}`);
+      if (activeBtn) {
+        activeBtn.classList.remove('bg-sand', 'text-navy');
+        activeBtn.classList.add('bg-navy', 'text-white', 'shadow-sm');
+      }
+
+      applyFilters();
+    }
+
+    function quickFilter(cat) {
+      setCategory(cat);
+    }
+
+    function syncSearchFromHero(val) {
+      searchQuery = val;
+      document.getElementById('dir-search-input').value = val;
+      applyFilters();
+    }
+
+    function handleSearch(val) {
+      searchQuery = val;
+      document.getElementById('hero-search-input').value = val;
+      applyFilters();
+    }
+
+    function resetFilters() {
+      activeCategory = 'all';
+      searchQuery = '';
+      document.getElementById('hero-search-input').value = '';
+      document.getElementById('dir-search-input').value = '';
+      document.getElementById('filter-specialty').value = 'all';
+      document.getElementById('filter-price').value = 'all';
+      document.getElementById('filter-sort').value = 'featured';
+      setCategory('all');
+    }
+
+    function applyFilters() {
+      const specialty = document.getElementById('filter-specialty').value;
+      const priceTier = document.getElementById('filter-price').value;
+      const sortBy = document.getElementById('filter-sort').value;
+      const q = searchQuery.trim().toLowerCase();
+
+      let filtered = LISTINGS.filter((item) => {
+        // Category match
+        if (activeCategory !== 'all' && item.category !== activeCategory) return false;
+
+        // Specialty match
+        if (specialty !== 'all' && !item.specialties.includes(specialty)) return false;
+
+        // Price tier match
+        if (priceTier !== 'all' && item.priceTier !== priceTier) return false;
+
+        // Bilingual search across both EN and AR fields
+        if (q.length > 0) {
+          const searchableText = [
+            item.en.name,
+            item.en.subcat,
+            item.en.desc,
+            item.en.location,
+            ...item.en.tags,
+            item.ar.name,
+            item.ar.subcat,
+            item.ar.desc,
+            item.ar.location,
+            ...item.ar.tags
+          ]
+            .join(' ')
+            .toLowerCase();
+          if (!searchableText.includes(q)) return false;
+        }
+
+        return true;
+      });
+
+      // Sorting
+      if (sortBy === 'rating') {
+        filtered.sort((a, b) => b.rating - a.rating);
+      } else if (sortBy === 'priceAsc') {
+        filtered.sort((a, b) => a.priceOMR - b.priceOMR);
+      } else if (sortBy === 'priceDesc') {
+        filtered.sort((a, b) => b.priceOMR - a.priceOMR);
+      } else {
+        filtered.sort((a, b) => a.featuredRank - b.featuredRank);
+      }
+
+      renderCards(filtered);
+    }
+
+    function getCategoryBadgeLabel(cat) {
+      const dict = I18N[currentLang];
+      if (cat === 'attraction') return dict.catAttractions;
+      if (cat === 'tour') return dict.catTours;
+      if (cat === 'hotel') return dict.catHotels;
+      return dict.catRestaurants;
+    }
+
+    function renderCards(items) {
+      const grid = document.getElementById('listings-grid');
+      const emptyState = document.getElementById('empty-state');
+      const counter = document.getElementById('results-counter');
+      const dict = I18N[currentLang];
+
+      counter.textContent = dict.showingCount(items.length);
+
+      if (items.length === 0) {
+        grid.innerHTML = '';
+        emptyState.classList.remove('hidden');
+        return;
+      }
+
+      emptyState.classList.add('hidden');
+
+      grid.innerHTML = items
+        .map((item) => {
+          const data = item[currentLang];
+          const isSaved = savedIds.includes(item.id);
+          const catLabel = getCategoryBadgeLabel(item.category);
+
+          return `
+            <article class="group bg-white rounded-3xl border border-sand-border shadow-soft hover:shadow-card transition-all duration-300 flex flex-col justify-between overflow-hidden">
+              
+              <!-- Visual Header Banner -->
+              <div>
+                <div onclick="openModal('${item.id}')" class="cursor-pointer relative h-40 p-5 bg-gradient-to-br ${item.gradient} text-white flex flex-col justify-between overflow-hidden">
+                  <!-- Decorative Geometric Pattern Overlay -->
+                  <div class="absolute -right-6 -bottom-6 text-7xl opacity-20 select-none group-hover:scale-110 transition-transform duration-500">
+                    ${item.icon}
+                  </div>
+
+                  <div class="flex items-center justify-between relative z-10">
+                    <span class="px-3 py-1 rounded-full bg-white/15 backdrop-blur-md text-xs font-bold tracking-wide">
+                      ${catLabel}
+                    </span>
+
+                    <div class="flex items-center gap-2">
+                      <span class="px-2.5 py-1 rounded-full bg-navy/60 backdrop-blur-md text-xs font-bold text-gold-light">
+                        ★ ${item.rating.toFixed(1)}
+                      </span>
+                      <button
+                        onclick="event.stopPropagation(); toggleSave('${item.id}')"
+                        aria-label="Save to Trip"
+                        class="w-9 h-9 rounded-full flex items-center justify-center transition-all ${
+                          isSaved
+                            ? 'bg-gold-fort text-white shadow-md scale-105'
+                            : 'bg-white/20 hover:bg-white/35 text-white'
+                        }"
+                      >
+                        ${isSaved ? '♥' : '♡'}
+                      </button>
+                    </div>
+                  </div>
+
+                  <div class="relative z-10">
+                    <div class="text-xs font-semibold text-sand/85 truncate">${data.subcat}</div>
+                    <h3 class="font-heading text-xl font-bold leading-snug mt-0.5 line-clamp-1 group-hover:text-gold-light transition-colors">
+                      ${data.name}
+                    </h3>
+                  </div>
+                </div>
+
+                <!-- Card Body -->
+                <div class="p-5 sm:p-6">
+                  <!-- Location -->
+                  <div class="flex items-center gap-1.5 text-xs font-semibold text-teal-fjord mb-2.5">
+                    <span>📍</span>
+                    <span class="truncate">${data.location}</span>
+                  </div>
+
+                  <!-- Description -->
+                  <p class="text-sm text-navy/75 leading-relaxed line-clamp-3 mb-4">
+                    ${data.desc}
+                  </p>
+
+                  <!-- Highlight Tags -->
+                  <div class="flex flex-wrap gap-1.5">
+                    ${data.tags
+                      .slice(0, 3)
+                      .map(
+                        (tag) =>
+                          `<span class="px-2.5 py-1 rounded-lg bg-sand text-navy/80 text-[11px] font-semibold border border-sand-border/70">${tag}</span>`
+                      )
+                      .join('')}
+                  </div>
+                </div>
+              </div>
+
+              <!-- Card Footer -->
+              <div class="px-5 sm:px-6 py-4 bg-sand/50 border-t border-sand-border flex items-center justify-between gap-3">
+                <div>
+                  <div class="text-[11px] font-semibold text-navy/50 uppercase">${
+                    item.priceOMR === 0 ? dict.freeEntry : formatPrice(item.priceOMR)
+                  }</div>
+                  <div class="text-xs font-bold text-navy truncate max-w-[165px]">${data.priceLabel}</div>
+                </div>
+
+                <button
+                  onclick="openModal('${item.id}')"
+                  class="px-4 py-2.5 rounded-xl bg-navy hover:bg-teal-fjord text-white font-bold text-xs sm:text-sm transition-colors shrink-0"
+                >
+                  ${dict.viewDetailsBtn}
+                </button>
+              </div>
+            </article>
+          `;
+        })
+        .join('');
+    }
+
+    // -------------------- GUIDE TABS RENDERING --------------------
+    function setGuideTab(tabKey) {
+      activeGuideTab = tabKey;
+
+      document.querySelectorAll('.guide-tab').forEach((btn) => {
+        btn.classList.remove('bg-navy', 'text-white');
+        btn.classList.add('bg-sand', 'text-navy');
+      });
+
+      const activeBtn = document.getElementById(`gtab-${tabKey}`);
+      if (activeBtn) {
+        activeBtn.classList.remove('bg-sand', 'text-navy');
+        activeBtn.classList.add('bg-navy', 'text-white');
+      }
+
+      renderGuideTab();
+    }
+
+    function renderGuideTab() {
+      const container = document.getElementById('guide-content-area');
+      const items = GUIDE_CONTENT[activeGuideTab][currentLang];
+
+      container.innerHTML = items
+        .map(
+          (block) => `
+          <div class="p-4 sm:p-5 rounded-2xl bg-sand border border-sand-border/80 flex items-start gap-4">
+            <div class="w-11 h-11 rounded-2xl bg-white border border-sand-border flex items-center justify-center text-xl shrink-0 shadow-xs">
+              ${block.icon}
+            </div>
+            <div>
+              <h4 class="font-bold text-navy text-base mb-1">${block.title}</h4>
+              <p class="text-sm text-navy/75 leading-relaxed">${block.text}</p>
+            </div>
+          </div>
+        `
+        )
+        .join('');
+    }
+
+    // -------------------- SHORTLIST / TRIP PLANNER & CURRENCY --------------------
+    function formatPrice(omrAmount) {
+      const curr = CURRENCY_RATES[selectedCurrency];
+      const converted = (omrAmount * curr.rate).toFixed(selectedCurrency === 'OMR' ? 2 : 0);
+      const sym = currentLang === 'ar' ? curr.arSymbol : curr.symbol;
+      return `${converted} ${sym}`;
+    }
+
+    function changeCurrency(curr) {
+      selectedCurrency = curr;
+      renderSavedShortlist();
+      applyFilters();
+    }
+
+    function toggleSave(id) {
+      if (savedIds.includes(id)) {
+        savedIds = savedIds.filter((item) => item !== id);
+      } else {
+        savedIds.push(id);
+      }
+
+      applyFilters();
+      renderSavedShortlist();
+      if (activeModalItem && activeModalItem.id === id) {
+        updateModalSaveButton();
+      }
+    }
+
+    function loadSampleItinerary() {
+      savedIds = ['att-1', 'att-2', 'tour-1', 'hot-1', 'res-1'];
+      applyFilters();
+      renderSavedShortlist();
+    }
+
+    function clearSavedItems() {
+      savedIds = [];
+      applyFilters();
+      renderSavedShortlist();
+    }
+
+    function renderSavedShortlist() {
+      const dict = I18N[currentLang];
+      const badge = document.getElementById('saved-badge');
+      const inlineList = document.getElementById('planner-inline-list');
+      const drawerList = document.getElementById('drawer-items-list');
+      const totalInline = document.getElementById('planner-total-display');
+      const totalDrawer = document.getElementById('drawer-total-display');
+
+      badge.textContent = savedIds.length;
+
+      const savedItems = LISTINGS.filter((item) => savedIds.includes(item.id));
+      const totalOMR = savedItems.reduce((sum, item) => sum + item.priceOMR, 0);
+      const formattedTotal = formatPrice(totalOMR);
+
+      totalInline.textContent = formattedTotal;
+      totalDrawer.textContent = formattedTotal;
+
+      if (savedItems.length === 0) {
+        inlineList.innerHTML = `<div class="p-4 rounded-2xl bg-white/5 border border-white/10 text-xs text-sand/70 text-center">${dict.emptyPlannerText}</div>`;
+        drawerList.innerHTML = `<div class="p-8 rounded-2xl bg-sand border border-sand-border text-sm text-navy/70 text-center">${dict.emptyPlannerText}</div>`;
+        return;
+      }
+
+      // Inline Planner List (Dark Navy Card)
+      inlineList.innerHTML = savedItems
+        .map((item) => {
+          const data = item[currentLang];
+          return `
+            <div class="flex items-center justify-between gap-3 p-3 rounded-xl bg-white/10 border border-white/10">
+              <div class="min-w-0">
+                <div class="text-xs font-bold text-white truncate">${item.icon} ${data.name}</div>
+                <div class="text-[11px] text-gold-light">${
+                  item.priceOMR === 0 ? dict.freeEntry : formatPrice(item.priceOMR)
+                }</div>
+              </div>
+              <button
+                onclick="toggleSave('${item.id}')"
+                class="text-xs px-2 py-1 rounded-lg bg-white/10 hover:bg-red-500/80 text-white transition-colors"
+                aria-label="Remove"
+              >
+                ✕
+              </button>
+            </div>
+          `;
+        })
+        .join('');
+
+      // Slide-Over Drawer List (Light Card)
+      drawerList.innerHTML = savedItems
+        .map((item) => {
+          const data = item[currentLang];
+          return `
+            <div class="flex items-center justify-between gap-3 p-4 rounded-2xl bg-sand border border-sand-border">
+              <div class="min-w-0 cursor-pointer" onclick="toggleDrawer(false); openModal('${item.id}')">
+                <span class="text-[10px] font-bold uppercase tracking-wider text-teal-fjord">${getCategoryBadgeLabel(
+                  item.category
+                )}</span>
+                <div class="text-sm font-bold text-navy truncate mt-0.5">${item.icon} ${data.name}</div>
+                <div class="text-xs text-navy/65 mt-0.5">${
+                  item.priceOMR === 0 ? dict.freeEntry : formatPrice(item.priceOMR)
+                }</div>
+              </div>
+              <button
+                onclick="toggleSave('${item.id}')"
+                class="w-8 h-8 rounded-xl bg-white border border-sand-border hover:bg-red-50 hover:text-red-600 text-navy text-xs font-bold shrink-0"
+              >
+                ✕
+              </button>
+            </div>
+          `;
+        })
+        .join('');
+    }
+
+    function toggleDrawer(open) {
+      const drawer = document.getElementById('shortlist-drawer');
+      if (open) {
+        drawer.classList.remove('hidden');
+      } else {
+        drawer.classList.add('hidden');
+      }
+    }
+
+    function copyItineraryToClipboard() {
+      const dict = I18N[currentLang];
+      const savedItems = LISTINGS.filter((item) => savedIds.includes(item.id));
+      if (savedItems.length === 0) return;
+
+      const lines = savedItems.map(
+        (item, idx) =>
+          `${idx + 1}. ${item[currentLang].name} (${getCategoryBadgeLabel(item.category)}) — ${
+            item.priceOMR === 0 ? dict.freeEntry : formatPrice(item.priceOMR)
+          }`
+      );
+      const totalOMR = savedItems.reduce((sum, item) => sum + item.priceOMR, 0);
+      const header =
+        currentLang === 'ar'
+          ? 'برنامج رحلتي في خصب — محافظة مسندم، سلطنة عُمان:'
+          : 'My Khasab Trip Plan — Musandam, Sultanate of Oman:';
+      const footer = `${dict.estTotalLabel}: ${formatPrice(totalOMR)}`;
+
+      const fullText = `${header}\n\n${lines.join('\n')}\n\n${footer}`;
+
+      // Reliable iFrame-safe copy using document.execCommand('copy')
+      const tempTextArea = document.createElement('textarea');
+      tempTextArea.value = fullText;
+      document.body.appendChild(tempTextArea);
+      tempTextArea.select();
+      document.execCommand('copy');
+      document.body.removeChild(tempTextArea);
+
+      const toast = document.getElementById('copy-toast');
+      toast.textContent = dict.copiedToast;
+      toast.classList.remove('hidden');
+      setTimeout(() => toast.classList.add('hidden'), 3000);
+    }
+
+    // -------------------- DETAILS MODAL & BOOKING SIMULATOR --------------------
+    function openModal(id) {
+      const item = LISTINGS.find((entry) => entry.id === id);
+      if (!item) return;
+
+      activeModalItem = item;
+      const data = item[currentLang];
+      const dict = I18N[currentLang];
+
+      // Update Banner & Text
+      const banner = document.getElementById('modal-banner');
+      banner.className = `relative h-44 sm:h-52 p-6 flex flex-col justify-between text-white bg-gradient-to-br ${item.gradient}`;
+
+      document.getElementById('modal-cat-badge').textContent = getCategoryBadgeLabel(item.category);
+      document.getElementById('modal-subcat').textContent = data.subcat;
+      document.getElementById('modal-rating').textContent = `★ ${item.rating.toFixed(1)}`;
+      document.getElementById('modal-title').textContent = `${item.icon} ${data.name}`;
+
+      document.getElementById('modal-price').textContent = data.priceLabel;
+      document.getElementById('modal-hours').textContent = data.hours;
+      document.getElementById('modal-location').textContent = data.location;
+      document.getElementById('modal-desc').textContent = data.desc;
+
+      // Tags
+      document.getElementById('modal-tags').innerHTML = data.tags
+        .map(
+          (tag) =>
+            `<span class="px-3 py-1.5 rounded-xl bg-teal-soft text-teal-fjord text-xs font-bold">${tag}</span>`
+        )
+        .join('');
+
+      // Phone & WhatsApp links
+      const cleanPhone = item.phone.replace(/[^0-9]/g, '');
+      document.getElementById('modal-call-btn').href = `tel:${item.phone}`;
+      document.getElementById('modal-phone-text').textContent = item.phone;
+      const waMsg = encodeURIComponent(
+        currentLang === 'ar'
+          ? `مرحباً، أرغب بالاستفسار والحجز لدى ${item.ar.name} عبر بوابة اكتشف خصب.`
+          : `Hello! I would like to inquire about booking with ${item.en.name} via Discover Khasab.`
+      );
+      document.getElementById('modal-whatsapp-btn').href = `https://wa.me/${cleanPhone}?text=${waMsg}`;
+
+      updateModalSaveButton();
+
+      // Reset booking confirmation state
+      document.getElementById('booking-confirmation').classList.add('hidden');
+      document.getElementById('booking-form').classList.remove('hidden');
+
+      // Show modal
+      const modal = document.getElementById('detail-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function updateModalSaveButton() {
+      if (!activeModalItem) return;
+      const dict = I18N[currentLang];
+      const isSaved = savedIds.includes(activeModalItem.id);
+      const btn = document.getElementById('modal-save-btn');
+      btn.innerHTML = isSaved ? `♥ ${dict.modalSavedBtn}` : `♡ ${dict.modalSaveBtn}`;
+    }
+
+    function toggleSaveFromModal() {
+      if (!activeModalItem) return;
+      toggleSave(activeModalItem.id);
+    }
+
+    function closeModal() {
+      const modal = document.getElementById('detail-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      activeModalItem = null;
+    }
+
+    function submitBooking(e) {
+      e.preventDefault();
+      if (!activeModalItem) return;
+
+      const name = document.getElementById('book-name').value;
+      const date = document.getElementById('book-date').value;
+      const guests = document.getElementById('book-guests').value;
+      const placeName = activeModalItem[currentLang].name;
+
+      const msg =
+        currentLang === 'ar'
+          ? `شكراً لك يا ${name}. تم تسجيل طلب الحجز المبدئي لدى «${placeName}» بتاريخ ${date} لعدد (${guests}) ضيوف. سيتواصل معك فريق الحجوزات قريباً.`
+          : `Thank you, ${name}. Your reservation inquiry for "${placeName}" on ${date} (${guests} guest(s)) has been logged. Our local coordinator will confirm shortly.`;
+
+      document.getElementById('booking-confirmation-text').textContent = msg;
+      document.getElementById('booking-confirmation').classList.remove('hidden');
+    }
+
+    // -------------------- MOBILE MENU TOGGLE --------------------
+    function toggleMobileMenu() {
+      const menu = document.getElementById('mobile-menu');
+      menu.classList.toggle('hidden');
+    }
+  </script>
+</body>
+</html>
